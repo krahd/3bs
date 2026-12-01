@@ -50,6 +50,28 @@ queue saturation during stalled message dispatch, not lost MIDI. These are
 observations from a virtual CoreMIDI CI session; they do not define an accepted
 performance jitter tolerance or qualify combined interactive UI/GPU stress.
 
+## Local qualification attempt — 1 December 2026
+
+The [Mac checkpoint](reliability/2026-12-01/MAC-QUALIFICATION.md) records an
+explicitly authorised local attempt. Candidate SHA-256, archive integrity and
+provenance were reverified. A bounded native inventory compiled and ran on an
+M1 Max / macOS 27.2.1 and measured one 2x backing-scale display. Ableton Live
+12 Suite 12.4.16 was found; actual host operation was not tested.
+
+Installation was rejected by the installed bridge policy before any bundle
+replacement. In an isolated canonical workspace, 36 core/test/build files
+matched their Git blob hashes and Release core CMake configuration passed,
+but the build tool was blocked by the workspace sandbox's path restrictions.
+No product test ran in this local session. No source, parameter, preset or
+conceptual change follows from this execution-environment failure.
+
+The [operator handoff](reliability/2026-12-01/OPERATOR-HANDOFF.md) makes the
+remaining installation and qualification steps concrete. Permission has
+already been granted for the local qualification; the blocker is an unavailable
+scoped installation capability, not a request for repeated consent. The
+existing actual-host, physical-device, display-interaction and combined-load
+gates remain open, as do any later signing/notarisation requirements.
+
 ## Intermediate checkpoints
 
 The following records retain the outcomes and outstanding gates at each earlier
@@ -207,4 +229,5 @@ open until recorded with versions, build SHA, destination and results:
 | Distribution | Signing identity and notarisation, independently evidenced if a public release is prepared |
 
 Automated native evidence must not be substituted for Logic/Ableton routing or
-physical-device measurements. No user Mac access is assumed by these checks.
+physical-device measurements. Local Mac access is separately authorised; the
+1 December attempt above does not close those behavioural gates.

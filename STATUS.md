@@ -1,6 +1,6 @@
 # The Three Body Solution - Project Status
 
-Last updated: 2026-11-27 22-45 GMT-3
+Last updated: 2026-12-01 17-11 GMT-3
 
 ## Project purpose
 
@@ -38,6 +38,14 @@ Actual Logic/Ableton, physical-device, display-scale and combined sustained
 UI/render/MIDI qualification remains open. The exact evidence and boundaries
 are in [RELIABILITY-ACCEPTANCE.md](RELIABILITY-ACCEPTANCE.md), with an executable
 [host qualification procedure](reliability/2026-11-27/HOST-QUALIFICATION.md).
+
+On 1 December, explicitly authorised local qualification confirmed the Mac and
+Ableton versions and an actual 2x backing scale through a compiled native
+inventory. Candidate installation was rejected by the bridge policy; core
+configuration succeeded but the workspace sandbox blocked the build tool.
+No installed bundle was replaced and no product test ran in that session.
+The [local qualification checkpoint](reliability/2026-12-01/MAC-QUALIFICATION.md)
+retains the evidence and [operator handoff](reliability/2026-12-01/OPERATOR-HANDOFF.md).
 
 ## Architecture overview
 
@@ -135,6 +143,11 @@ repository.
 
 ## Recent changes
 
+- 2026-12-01: recorded authorised Mac preflight and native metadata execution,
+  verified candidate identity and 36 canonical source/build files, and retained
+  the installation and workspace-build blockers. Actual host/device/display
+  qualification remains open; existing installations and product source were
+  preserved.
 - 2026-11-27: integrated PR #2 after all automated acceptance gates passed;
   verified development archives and retained the exact native evidence,
   historical failures and remaining host/device qualification procedure.
@@ -284,6 +297,28 @@ All 48 runs had finite state, bounded work, valid events and empty final ledgers
 new tolerance or a change to the solver/defaults. The JUCE submodule remains
 pinned to 8.0.13.
 
+### Local qualification attempt — 1 December 2026
+
+The observed environment is an Apple M1 Max running macOS 27.2.1 (26B131), with
+Ableton Live 12 Suite 12.4.16. A bounded Objective-C++ inventory compiled and
+ran successfully in the isolated workspace; its native screen query measured
+one 2x display at 2056 x 1329 logical size. Zero reported CoreMIDI endpoints are
+ambiguous because the count APIs also return zero on error. Permission
+preflights apply only to that helper's execution context. Logic was not found
+at the inspected system paths, and other installation locations remain unknown.
+
+The verified development candidate was not installed: the first asset retrieval
+failed under confinement and the subsequent installation request was rejected
+before execution. In the isolated canonical workspace, all 36 selected core,
+test and root build files matched their Git blob hashes. Release core CMake
+configuration passed, but Make could not enter its own build directory under
+the sandbox. No product test ran; these are execution-environment limitations,
+not new product failures or replacements for the prior CI evidence.
+
+The [dated checkpoint](reliability/2026-12-01/MAC-QUALIFICATION.md) records the
+results and preservation state. The earlier October statement about Logic
+installation remains historical rather than an exhaustive current inventory.
+
 ### Original audit evidence — 27 November 2026
 
 The immutable [audit evidence](audit/2026-11-27/EVIDENCE.md) records the original
@@ -328,8 +363,10 @@ Historical native evidence:
 
 ## Next steps
 
-Use the exact candidate and versioned acceptance checklist for the remaining
-host/device/display sessions. Record observed versions, destination, build SHA,
+Use the [operator handoff](reliability/2026-12-01/OPERATOR-HANDOFF.md) to install
+the exact candidate while preserving existing bundles and projects, then apply
+the versioned acceptance checklist for the remaining host/device/display
+sessions. Record observed versions, destination, build SHA,
 results and any failure before making a release-readiness claim. Project
 administration is derived from the canonical owner and reconciled in
 `krahd/tom-work-admin`; technical evidence remains here.
@@ -358,5 +395,5 @@ material and may contain placeholders or superseded spelling.
 
 ---
 
-Last updated: 2026-11-27 22-45 GMT-3
+Last updated: 2026-12-01 17-11 GMT-3
 
