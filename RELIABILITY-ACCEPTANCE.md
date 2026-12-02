@@ -80,6 +80,9 @@ when the app terminated normally and does not qualify the sustained session.
 Live was launched and rescanned but candidate loading and actual host
 behaviour were not established. The host, physical-device, interactive
 display and 30-minute combined gates remain open.
+GitHub reported the repository as public during this continuation; its
+private-until-qualified policy is therefore not currently satisfied.
+Repository visibility was not changed.
 
 ## Intermediate checkpoints
 

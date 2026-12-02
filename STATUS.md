@@ -1,6 +1,6 @@
 # The Three Body Solution - Project Status
 
-Last updated: 2026-12-01 21-25 GMT-3
+Last updated: 2026-12-01 21-28 GMT-3
 
 ## Project purpose
 
@@ -365,6 +365,9 @@ Historical native evidence:
 
 ## Pending acceptance
 
+- GitHub reported the repository as public on 1 December, despite the
+  private-until-qualified policy in `AGENTS.md`. Visibility was not changed;
+  that mismatch requires a human decision.
 - Record Logic AU and Ableton VST3 sessions for actual routing, save/reopen,
   editor-open recall, loop/seek/bypass, multiple instances, offline processing
   and final teardown note termination.
@@ -412,5 +415,5 @@ material and may contain placeholders or superseded spelling.
 
 ---
 
-Last updated: 2026-12-01 21-25 GMT-3
+Last updated: 2026-12-01 21-28 GMT-3
 
