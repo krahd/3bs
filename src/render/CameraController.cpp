@@ -5,7 +5,6 @@
 
 #include <algorithm>
 #include <cmath>
-#include <limits>
 
 namespace threebs {
 namespace {
@@ -17,19 +16,13 @@ double smoothstep(double value) noexcept {
     return value * value * (3.0 - 2.0 * value);
 }
 
-bool raySphere(const Vec3& origin, const Vec3& direction, const Vec3& center,
-               double radius, double& distance) noexcept {
+bool rayHitsSphere(const Vec3& origin, const Vec3& direction, const Vec3& center,
+                   double radius) noexcept {
     const auto offset = origin - center;
     const auto b = dot(offset, direction);
     const auto c = dot(offset, offset) - radius * radius;
     const auto discriminant = b * b - c;
-    if (discriminant < 0.0)
-        return false;
-    const auto root = std::sqrt(discriminant);
-    const auto nearDistance = -b - root;
-    const auto farDistance = -b + root;
-    distance = nearDistance > 0.0 ? nearDistance : farDistance;
-    return distance > 0.0;
+    return discriminant >= 0.0 && -b - std::sqrt(discriminant) > 0.0;
 }
 
 } // namespace
@@ -155,18 +148,29 @@ int CameraController::hitTest(double x, double y, double width, double height,
     const auto ray = normalized(camera.forward
                                 + camera.right * (ndcX * aspect * tanHalfFov)
                                 + camera.up * (ndcY * tanHalfFov));
-    auto nearest = std::numeric_limits<double>::max();
-    int selected = -1;
-    for (std::size_t body = 0; body < bodyCount; ++body) {
-        double distance{};
-        if (raySphere(camera.position, ray, bodies[body].position,
-                      planetRadius(bodies[body].mass), distance)
-            && distance < nearest) {
-            nearest = distance;
-            selected = static_cast<int>(body);
-        }
+    for (const auto body : planetOcclusionOrder(camera.position, bodies)) {
+        if (rayHitsSphere(camera.position, ray, bodies[body].position, planetRadius(bodies[body].mass)))
+            return static_cast<int>(body);
     }
-    return selected;
+    return -1;
+}
+
+std::array<std::size_t, bodyCount> CameraController::planetOcclusionOrder(
+    Vec3 cameraPosition, const std::array<BodyState, bodyCount>& bodies) noexcept {
+    std::array<std::size_t, bodyCount> order{};
+    std::array<double, bodyCount> distanceProducts{};
+    for (std::size_t body = 0; body < bodyCount; ++body) {
+        order[body] = body;
+        const auto radius = planetRadius(bodies[body].mass);
+        // The entry and exit distances along any ray through the sphere have
+        // this product, so it preserves the order of disjoint spheres.
+        distanceProducts[body] = lengthSquared(bodies[body].position - cameraPosition) - radius * radius;
+    }
+    std::sort(order.begin(), order.end(), [&distanceProducts](std::size_t first, std::size_t second) {
+        return distanceProducts[first] == distanceProducts[second] ? first < second
+            : distanceProducts[first] < distanceProducts[second];
+    });
+    return order;
 }
 
 Vec3 CameraController::barycenter(const std::array<BodyState, bodyCount>& bodies) noexcept {

@@ -1,6 +1,6 @@
 # The Three Body Solution - Project Status
 
-Last updated: 2026-12-01 21-28 GMT-3
+Last updated: 2026-12-01 23-06 GMT-3
 
 ## Project purpose
 
@@ -147,6 +147,9 @@ repository.
 
 ## Recent changes
 
+- 2026-12-01: composited full-size planets from back to front, with reversed-Z
+  depth testing for each planet's surface and shells. Removed the intersection
+  tint and used the same occlusion order for camera picking.
 - 2026-12-01: installed the verified candidate with original bundle backups;
   built Release and passed 18/18 local native tests, auval and pluginval.
   Retained a short interrupted standalone MIDI capture; Ableton candidate
@@ -261,6 +264,22 @@ repository.
   targets first so regenerated bundle metadata is always relinked and resigned.
 
 ## Tests and verification status
+
+### Planet occlusion — 1 December 2026
+
+`threebs_metal_smoke` samples the foreground limb against an isolated frame
+for partial and fully aligned overlaps, and checks that the exposed crescent
+of the rear planet remains visible. The first close-pass build, which reduced
+planet radii, failed the foreground comparison. The revised renderer passed
+and matching Mac GPU captures showed a clean overlap at the nominal radii.
+Camera tests cover picking both discs, an opposite camera angle and depth ties.
+
+`cmake --build --preset dev --parallel 3` and
+`ctest --preset dev --output-on-failure` completed with 12/12 passing.
+`cmake --build build/close-pass --parallel 6` rebuilt Release AU, VST3 and
+standalone bundles. All three passed strict code-signature verification.
+`MTL_DEBUG_LAYER=1 ctest --test-dir build/close-pass --output-on-failure`
+passed 18/18 with no skips. DAW testing of the rebuilt plugins remains open.
 
 ### Integrated reliability implementation
 
@@ -415,5 +434,5 @@ material and may contain placeholders or superseded spelling.
 
 ---
 
-Last updated: 2026-12-01 21-28 GMT-3
+Last updated: 2026-12-01 23-06 GMT-3
 

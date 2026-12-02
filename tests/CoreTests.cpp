@@ -381,6 +381,16 @@ void testCameraTargetAndHitTesting() {
           "camera selects nearest overlapping planet");
     check(camera.hitTest(10.0, 10.0, 1200.0, 760.0, overlapping) == -1,
           "camera background hit returns barycenter target");
+    overlapping[1] = {8.0, {0.0, -0.44, -0.15}, {}};
+    check(camera.hitTest(600.0, 415.0, 1200.0, 760.0, overlapping) == 0,
+          "camera selects the foreground disc even where the meshes would intersect");
+    check(camera.hitTest(600.0, 439.0, 1200.0, 760.0, overlapping) == 1,
+          "camera selects the exposed part of the rear disc");
+    check(threebs::CameraController::planetOcclusionOrder({0.0, 0.0, -7.0}, overlapping)[0] == 1,
+          "the opposite camera angle reverses the occlusion order");
+    overlapping[1] = overlapping[0];
+    check(camera.hitTest(600.0, 380.0, 1200.0, 760.0, overlapping) == 0,
+          "coincident spheres use a deterministic depth tie break");
     check(threebs::CameraController::isClick(2.0, 2.0)
               && !threebs::CameraController::isClick(4.0, 0.0),
           "camera click threshold is four pixels");

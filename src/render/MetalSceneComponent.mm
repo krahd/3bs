@@ -482,6 +482,7 @@ id<MTLTexture> makeGlyphAtlas(id<MTLDevice> device) {
     id<MTLRenderPipelineState> _backgroundPipeline;
     id<MTLRenderPipelineState> _starPipeline;
     id<MTLRenderPipelineState> _trailPipeline;
+    id<MTLRenderPipelineState> _planetDepthClearPipeline;
     id<MTLRenderPipelineState> _planetPipeline;
     id<MTLRenderPipelineState> _cloudPipeline;
     id<MTLRenderPipelineState> _atmospherePipeline;
@@ -494,6 +495,7 @@ id<MTLTexture> makeGlyphAtlas(id<MTLDevice> device) {
     id<MTLDepthStencilState> _depthWrite;
     id<MTLDepthStencilState> _depthRead;
     id<MTLDepthStencilState> _depthNone;
+    id<MTLDepthStencilState> _depthClear;
     id<MTLBuffer> _sphereVertices;
     id<MTLBuffer> _sphereIndices;
     id<MTLBuffer> _starInstances;
@@ -599,10 +601,12 @@ id<MTLTexture> makeGlyphAtlas(id<MTLDevice> device) {
                                                      MTLPixelFormat format, BOOL depth, BOOL blend) {
         MTLRenderPipelineDescriptor* descriptor = [MTLRenderPipelineDescriptor new];
         id<MTLFunction> vertex = [library newFunctionWithName:vertexName];
-        id<MTLFunction> fragment = [library newFunctionWithName:fragmentName];
+        id<MTLFunction> fragment = fragmentName != nil ? [library newFunctionWithName:fragmentName] : nil;
         descriptor.vertexFunction = vertex;
         descriptor.fragmentFunction = fragment;
         descriptor.colorAttachments[0].pixelFormat = format;
+        if (fragmentName == nil)
+            descriptor.colorAttachments[0].writeMask = MTLColorWriteMaskNone;
         descriptor.depthAttachmentPixelFormat = depth ? MTLPixelFormatDepth32Float : MTLPixelFormatInvalid;
         if (blend) {
             descriptor.colorAttachments[0].blendingEnabled = YES;
@@ -629,6 +633,7 @@ id<MTLTexture> makeGlyphAtlas(id<MTLDevice> device) {
     _backgroundPipeline = makePipeline(@"fullscreenVertex", @"backgroundFragment", hdr, YES, NO);
     _starPipeline = makePipeline(@"starVertex", @"starFragment", hdr, YES, YES);
     _trailPipeline = makePipeline(@"trailVertex", @"trailFragment", hdr, YES, YES);
+    _planetDepthClearPipeline = makePipeline(@"planetVertex", nil, hdr, YES, NO);
     _planetPipeline = makePipeline(@"planetVertex", @"planetFragment", hdr, YES, NO);
     _cloudPipeline = makePipeline(@"planetVertex", @"cloudFragment", hdr, YES, YES);
     _atmospherePipeline = makePipeline(@"planetVertex", @"atmosphereFragment", hdr, YES, YES);
@@ -687,6 +692,8 @@ id<MTLTexture> makeGlyphAtlas(id<MTLDevice> device) {
     _depthRead = [_device newDepthStencilStateWithDescriptor:depth];
     depth.depthCompareFunction = MTLCompareFunctionAlways;
     _depthNone = [_device newDepthStencilStateWithDescriptor:depth];
+    depth.depthWriteEnabled = YES;
+    _depthClear = [_device newDepthStencilStateWithDescriptor:depth];
     [depth release];
 
     std::vector<std::uint32_t> indices;
@@ -711,12 +718,13 @@ id<MTLTexture> makeGlyphAtlas(id<MTLDevice> device) {
     }
 
     _ready = _queue != nil && _backgroundPipeline != nil && _starPipeline != nil
-        && _trailPipeline != nil && _planetPipeline != nil && _cloudPipeline != nil
+        && _trailPipeline != nil && _planetDepthClearPipeline != nil
+        && _planetPipeline != nil && _cloudPipeline != nil
         && _atmospherePipeline != nil && _bloomExtractPipeline != nil
         && _blurPipeline != nil && _compositePipeline != nil && _sphereVertices != nil
         && _overlayPipeline != nil && _glyphPipeline != nil && _glyphAtlas != nil
         && _sphereIndices != nil && _starInstances != nil
-        && _depthWrite != nil && _depthRead != nil && _depthNone != nil
+        && _depthWrite != nil && _depthRead != nil && _depthNone != nil && _depthClear != nil
         && std::all_of(_frames.begin(), _frames.end(), [](const auto& frame) { return frame.ready(); });
     if (!_ready)
         threebs::writeMetalDiagnostic("resources", @"Required renderer resource allocation failed");
@@ -734,6 +742,7 @@ id<MTLTexture> makeGlyphAtlas(id<MTLDevice> device) {
     [_starInstances release];
     [_sphereIndices release];
     [_sphereVertices release];
+    [_depthClear release];
     [_depthNone release];
     [_depthRead release];
     [_depthWrite release];
@@ -746,6 +755,7 @@ id<MTLTexture> makeGlyphAtlas(id<MTLDevice> device) {
     [_atmospherePipeline release];
     [_cloudPipeline release];
     [_planetPipeline release];
+    [_planetDepthClearPipeline release];
     [_trailPipeline release];
     [_starPipeline release];
     [_backgroundPipeline release];
@@ -1242,30 +1252,41 @@ id<MTLTexture> makeGlyphAtlas(id<MTLDevice> device) {
             [encoder drawPrimitives:MTLPrimitiveTypeTriangleStrip vertexStart:range.location vertexCount:range.length];
     }
 
-    [encoder setCullMode:MTLCullModeBack];
-    [encoder setDepthStencilState:_depthWrite];
-    [encoder setRenderPipelineState:_planetPipeline];
+    const auto order = threebs::CameraController::planetOcclusionOrder(basis.position, _latest.bodies);
+    const MTLViewport viewport{0.0, 0.0, static_cast<double>(_targetWidth),
+                               static_cast<double>(_targetHeight), 0.0, 1.0};
+    auto depthClearViewport = viewport;
+    depthClearViewport.zfar = 0.0;
     [encoder setVertexBuffer:_sphereVertices offset:0 atIndex:0];
-    [encoder setVertexBuffer:frame.planets offset:0 atIndex:1];
     [encoder setVertexBytes:&uniforms length:sizeof(uniforms) atIndex:2];
     [encoder setFragmentBytes:&uniforms length:sizeof(uniforms) atIndex:0];
-    [encoder setFragmentBuffer:frame.planets offset:0 atIndex:1];
-    [encoder drawIndexedPrimitives:MTLPrimitiveTypeTriangle indexCount:_sphereIndexCount
-                         indexType:MTLIndexTypeUInt32 indexBuffer:_sphereIndices indexBufferOffset:0
-                     instanceCount:threebs::bodyCount];
 
-    [encoder setDepthStencilState:_depthRead];
-    [encoder setRenderPipelineState:_cloudPipeline];
-    [encoder setVertexBuffer:frame.clouds offset:0 atIndex:1];
-    [encoder drawIndexedPrimitives:MTLPrimitiveTypeTriangle indexCount:_sphereIndexCount
-                         indexType:MTLIndexTypeUInt32 indexBuffer:_sphereIndices indexBufferOffset:0
-                     instanceCount:threebs::bodyCount];
-    [encoder setCullMode:MTLCullModeFront];
-    [encoder setRenderPipelineState:_atmospherePipeline];
-    [encoder setVertexBuffer:frame.atmospheres offset:0 atIndex:1];
-    [encoder drawIndexedPrimitives:MTLPrimitiveTypeTriangle indexCount:_sphereIndexCount
-                         indexType:MTLIndexTypeUInt32 indexBuffer:_sphereIndices indexBufferOffset:0
-                     instanceCount:threebs::bodyCount];
+    const auto drawSphere = [&](id<MTLRenderPipelineState> pipeline, id<MTLBuffer> instances,
+                                std::size_t body) {
+        [encoder setRenderPipelineState:pipeline];
+        [encoder setVertexBuffer:instances offset:0 atIndex:1];
+        [encoder drawIndexedPrimitives:MTLPrimitiveTypeTriangle indexCount:_sphereIndexCount
+                             indexType:MTLIndexTypeUInt32 indexBuffer:_sphereIndices indexBufferOffset:0
+                         instanceCount:1 baseVertex:0 baseInstance:body];
+    };
+    for (auto layer = order.rbegin(); layer != order.rend(); ++layer) {
+        if (layer != order.rbegin()) {
+            // Preserve the composited colour and clear depth within this planet's
+            // outer silhouette. Its own surface still depth-tests its atmosphere.
+            [encoder setCullMode:MTLCullModeNone];
+            [encoder setDepthStencilState:_depthClear];
+            [encoder setViewport:depthClearViewport];
+            drawSphere(_planetDepthClearPipeline, frame.atmospheres, *layer);
+            [encoder setViewport:viewport];
+        }
+        [encoder setCullMode:MTLCullModeBack];
+        [encoder setDepthStencilState:_depthWrite];
+        drawSphere(_planetPipeline, frame.planets, *layer);
+        [encoder setDepthStencilState:_depthRead];
+        drawSphere(_cloudPipeline, frame.clouds, *layer);
+        [encoder setCullMode:MTLCullModeFront];
+        drawSphere(_atmospherePipeline, frame.atmospheres, *layer);
+    }
     [encoder endEncoding];
 
     MTLRenderPassDescriptor* bloomPass = [MTLRenderPassDescriptor renderPassDescriptor];

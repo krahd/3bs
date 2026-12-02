@@ -45,6 +45,9 @@ public:
     int hitTest(double x, double y, double width, double height,
                 const std::array<BodyState, bodyCount>& bodies) const noexcept;
 
+    static std::array<std::size_t, bodyCount> planetOcclusionOrder(
+        Vec3 cameraPosition, const std::array<BodyState, bodyCount>& bodies) noexcept;
+
     static Vec3 barycenter(const std::array<BodyState, bodyCount>& bodies) noexcept;
     static double framingDistance(const std::array<BodyState, bodyCount>& bodies,
                                   double aspectRatio) noexcept;

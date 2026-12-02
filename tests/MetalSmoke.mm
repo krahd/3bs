@@ -2,6 +2,7 @@
 // Copyright (c) 2026 Tomas Laurenzo
 
 #include "core/SnapshotQueue.h"
+#include "render/CameraController.h"
 #include "render/MetalSceneComponent.h"
 
 #include <juce_events/juce_events.h>
@@ -11,6 +12,7 @@
 
 #include <algorithm>
 #include <chrono>
+#include <cmath>
 #include <cstdlib>
 #include <iostream>
 #include <memory>
@@ -84,6 +86,72 @@ void drawAndWait(threebs::MetalSceneComponent& scene, MTKView* view) {
         return submittedTarget != 0
             && scene.performanceMetrics().completedFrameCount >= submittedTarget;
     }, "Metal device exists but no drawable frame completed within eight seconds");
+}
+
+threebs::RendererFrameCapture captureFrame(threebs::MetalSceneComponent& scene, MTKView* view) {
+    threebs::MetalSceneTestAccess::requestCapture(scene);
+    drawAndWait(scene, view);
+    threebs::RendererFrameCapture capture;
+    await(scene, [&] {
+        capture = threebs::MetalSceneTestAccess::capture(scene);
+        return !capture.bgraPixels.empty();
+    }, "GPU frame readback did not complete");
+    return capture;
+}
+
+void checkPlanetOcclusion(threebs::MetalSceneComponent& scene, MTKView* view,
+                          threebs::SpscQueue<threebs::RenderSnapshot, 64>& snapshots,
+                          std::uint64_t revision) {
+    constexpr float cameraDistance = 4.0F;
+    threebs::PresentationState presentation;
+    presentation.camera.pitch = 0.0F;
+    presentation.camera.distance = cameraDistance;
+    presentation.camera.focusBody = 0;
+    presentation.camera.autoFrame = false;
+    presentation.camera.autoOrbit = 0.0F;
+    presentation.visual.palette = threebs::PaletteId::Ember;
+    presentation.visual.bloom = 0.0F;
+    presentation.notePaneMinimized = true;
+    scene.setPresentationState(presentation);
+
+    const auto captureWithRearAt = [&](double rearY) {
+        threebs::RenderSnapshot snapshot;
+        snapshot.bodies = {{{1.0, {0.0, 0.0, 0.0}, {}}, {1.0, {0.0, rearY, -0.15}, {}},
+                            {1.0, {6.0, 0.0, 0.0}, {}}}};
+        snapshot.sequence = revision;
+        snapshot.trajectoryRevision = revision++;
+        check(snapshots.push(snapshot), "snapshot queue overflow in planet occlusion test");
+        return captureFrame(scene, view);
+    };
+    const auto isolated = captureWithRearAt(-3.0);
+    const auto pixelsPerUnit = static_cast<double>(isolated.height)
+        / (2.0 * cameraDistance * std::tan(threebs::CameraController::fieldOfViewRadians * 0.5));
+    const auto pixelAt = [&](double worldX, double worldY) {
+        const auto x = std::lround(static_cast<double>(isolated.width) * 0.5 + worldX * pixelsPerUnit);
+        const auto y = std::lround(static_cast<double>(isolated.height) * 0.5 - worldY * pixelsPerUnit);
+        check(x >= 0 && y >= 0 && static_cast<std::size_t>(x) < isolated.width
+                  && static_cast<std::size_t>(y) < isolated.height, "occlusion sample is outside the frame");
+        return (static_cast<std::size_t>(y) * isolated.width + static_cast<std::size_t>(x)) * 4U;
+    };
+    for (const double rearY : {-0.44, 0.0}) {
+        const auto overlap = captureWithRearAt(rearY);
+        check(overlap.width == isolated.width && overlap.height == isolated.height,
+              "occlusion frames have different dimensions");
+        int difference{};
+        // Sample inside the foreground limb, where the rear sphere overlaps it.
+        for (const double x : {-0.14, -0.12, -0.10}) {
+            for (const double y : {-0.26, -0.25, -0.24}) {
+                const auto pixel = pixelAt(x, y);
+                for (std::size_t channel = 0; channel < 3U; ++channel)
+                    difference += std::abs(isolated.bgraPixels[pixel + channel]
+                                           - overlap.bgraPixels[pixel + channel]);
+            }
+        }
+        check(difference < 18 * 27, "overlap alters the foreground planet's opaque disc");
+        const auto belowFront = pixelAt(-0.12, -0.55) + 2U;
+        check(rearY < 0.0 ? overlap.bgraPixels[belowFront] > 64 : overlap.bgraPixels[belowFront] < 48,
+              "the rear planet is visible only outside the foreground silhouette");
+    }
 }
 
 void fillHistory(threebs::SpscQueue<threebs::RenderSnapshot, 64>& snapshots,
@@ -204,13 +272,7 @@ int main() {
             drawAndWait(scene, view);
 
             fillHistory(snapshots, notes, sequence, 96, revision, 10.0 * static_cast<double>(revision));
-            threebs::MetalSceneTestAccess::requestCapture(scene);
-            drawAndWait(scene, view);
-            threebs::RendererFrameCapture capture;
-            await(scene, [&] {
-                capture = threebs::MetalSceneTestAccess::capture(scene);
-                return !capture.bgraPixels.empty();
-            }, "GPU frame readback did not complete");
+            const auto capture = captureFrame(scene, view);
             check(capture.width >= 320 && capture.height >= 200,
                   "captured native frame has invalid dimensions");
             unsigned minimum = 255, maximum = 0;
@@ -229,6 +291,7 @@ int main() {
                   "captured frame contains no meaningful rendered content");
             if (const auto* path = std::getenv("THREEBS_RENDER_CAPTURE_PATH"))
                 writeCapture(capture, path);
+            checkPlanetOcclusion(scene, view, snapshots, revision + 1U);
 
             await(scene, [&] {
                 const auto metrics = scene.performanceMetrics();

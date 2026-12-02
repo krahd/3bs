@@ -145,6 +145,9 @@ background to return to the barycenter. Double-click the background to fit all
 bodies while preserving the view angle. Manual zoom disables auto-frame until
 it is re-enabled on the Space page.
 
+When planets overlap in the camera view, the foreground disc covers the planet
+behind it. Both planets retain their size during the pass.
+
 ## Architecture and State
 
 `src/core/` owns physics, measurements, mapping, scheduling, deterministic PRNG
