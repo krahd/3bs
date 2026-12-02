@@ -1,0 +1,41 @@
+Test project /Users/tom/tom-repos/projects/3bs/build/native-qualification-20261201
+      Start  1: threebs_core_tests
+ 1/18 Test  #1: threebs_core_tests ....................   Passed    0.48 sec
+      Start  2: threebs_core_regression_tests
+ 2/18 Test  #2: threebs_core_regression_tests .........   Passed    0.54 sec
+      Start  3: threebs_numerical_tests
+ 3/18 Test  #3: threebs_numerical_tests ...............   Passed    0.19 sec
+      Start  4: threebs_numerical_presets
+ 4/18 Test  #4: threebs_numerical_presets .............   Passed    0.42 sec
+      Start  5: threebs_core_realtime_profile
+ 5/18 Test  #5: threebs_core_realtime_profile .........   Passed    1.06 sec
+      Start  6: threebs_input_key_ledger_tests
+ 6/18 Test  #6: threebs_input_key_ledger_tests ........   Passed    0.27 sec
+      Start  7: threebs_command_mailbox_tests
+ 7/18 Test  #7: threebs_command_mailbox_tests .........   Passed    0.20 sec
+      Start  8: threebs_standalone_tests
+ 8/18 Test  #8: threebs_standalone_tests ..............   Passed    0.22 sec
+      Start  9: threebs_renderer_data_tests
+ 9/18 Test  #9: threebs_renderer_data_tests ...........   Passed    0.21 sec
+      Start 10: threebs_factory_presets
+10/18 Test #10: threebs_factory_presets ...............   Passed    0.31 sec
+      Start 11: threebs_voicing_presets
+11/18 Test #11: threebs_voicing_presets ...............   Passed    0.13 sec
+      Start 12: threebs_star_catalog
+12/18 Test #12: threebs_star_catalog ..................   Passed    0.02 sec
+      Start 13: threebs_ui_smoke
+13/18 Test #13: threebs_ui_smoke ......................   Passed    6.75 sec
+      Start 14: threebs_metal_smoke
+14/18 Test #14: threebs_metal_smoke ...................   Passed    1.84 sec
+      Start 15: threebs_plugin_tests
+15/18 Test #15: threebs_plugin_tests ..................   Passed    2.11 sec
+      Start 16: threebs_processor_concurrency_tests
+16/18 Test #16: threebs_processor_concurrency_tests ...   Passed    2.54 sec
+      Start 17: threebs_realtime_profile
+17/18 Test #17: threebs_realtime_profile ..............   Passed    2.08 sec
+      Start 18: threebs_standalone_runtime_tests
+18/18 Test #18: threebs_standalone_runtime_tests ......   Passed    3.51 sec
+
+100% tests passed out of 18
+
+Total Test time (real) =  22.91 sec

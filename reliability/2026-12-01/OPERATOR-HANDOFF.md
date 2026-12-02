@@ -1,5 +1,10 @@
 # Mac operator qualification handoff
 
+**Superseded in part:** the candidate was subsequently installed with backups,
+and local build and validator checks ran. See the
+[local continuation](LOCAL-NATIVE-CONTINUATION.md) for current results and
+remaining gates. The instructions below retain the original handoff context.
+
 1 December 2026. Candidate installation remains blocked, and **no product tests or host/device qualification ran during this session**. This handoff continues the existing [host qualification procedure](../2026-11-27/HOST-QUALIFICATION.md); that procedure remains authoritative. The gravitational model, mapping vocabulary, three formats and parameter identities/ranges are unchanged.
 
 ## Candidate and observed environment

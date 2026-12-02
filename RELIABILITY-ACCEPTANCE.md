@@ -65,12 +65,21 @@ but the build tool was blocked by the workspace sandbox's path restrictions.
 No product test ran in this local session. No source, parameter, preset or
 conceptual change follows from this execution-environment failure.
 
-The [operator handoff](reliability/2026-12-01/OPERATOR-HANDOFF.md) makes the
-remaining installation and qualification steps concrete. Permission has
-already been granted for the local qualification; the blocker is an unavailable
-scoped installation capability, not a request for repeated consent. The
-existing actual-host, physical-device, display-interaction and combined-load
-gates remain open, as do any later signing/notarisation requirements.
+The [operator handoff](reliability/2026-12-01/OPERATOR-HANDOFF.md) recorded
+the remaining steps at that time. The later continuation below supersedes its
+installation blocker; actual-host, physical-device, display-interaction and
+combined-load gates remain open, as do signing/notarisation requirements.
+
+## Local continuation — 1 December 2026
+
+The [local continuation](reliability/2026-12-01/LOCAL-NATIVE-CONTINUATION.md)
+records a successful Release build, 18/18 local core/native tests, AU
+validation and VST3 pluginval. Candidate bundles were installed after
+preserving the originals. A short standalone receiver observation ended
+when the app terminated normally and does not qualify the sustained session.
+Live was launched and rescanned but candidate loading and actual host
+behaviour were not established. The host, physical-device, interactive
+display and 30-minute combined gates remain open.
 
 ## Intermediate checkpoints
 

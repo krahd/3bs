@@ -1,0 +1,778 @@
+
+    AU Validation Tool
+    Version: 1.10.0 
+    Copyright 2003-2019, Apple Inc. All Rights Reserved.
+    Specify -h (-help) for command options
+
+--------------------------------------------------
+VALIDATING AUDIO UNIT: 'aumi' - 'Tbs1' - 'Tmlz'
+--------------------------------------------------
+Manufacturer String: Tomas Laurenzo
+AudioUnit Name: The Three Body Solution
+Component Version: 0.1.0 (0x100)
+
+* * PASS
+--------------------------------------------------
+TESTING OPEN TIMES:
+COLD:
+Time to open AudioUnit:         270.985 ms
+WARM:
+Time to open AudioUnit:         0.844  ms
+This AudioUnit is a version 2 implementation.
+FIRST TIME:
+Time for initialization:        0.007 ms
+
+* * PASS
+--------------------------------------------------
+VERIFYING DEFAULT SCOPE FORMATS:
+Input Scope Bus Configuration:
+ Default Bus Count:0
+
+Output Scope Bus Configuration:
+ Default Bus Count:1
+    Default Format: AudioStreamBasicDescription:  2 ch,  44100 Hz, Float32, deinterleaved
+
+* * PASS
+--------------------------------------------------
+VERIFYING REQUIRED PROPERTIES:
+
+* * PASS
+--------------------------------------------------
+VERIFYING RECOMMENDED PROPERTIES:
+
+* * PASS
+--------------------------------------------------
+VERIFYING OPTIONAL PROPERTIES:
+  VERIFYING PROPERTY: Latency
+    PASS
+  VERIFYING PROPERTY: Tail Time
+    PASS
+  VERIFYING PROPERTY: Bypass Effect
+    PASS
+
+* * PASS
+--------------------------------------------------
+VERIFYING SPECIAL PROPERTIES:
+
+VERIFYING CUSTOM UI
+Cocoa Views Available: 1
+  JUCE_AUCocoaViewClass_86728abda6745a72
+    PASS
+
+HAS FACTORY PRESETS
+    ID:   0    Name: Untitled
+
+VERIFYING CLASS INFO
+    PASS
+
+TESTING HOST CALLBACKS
+    PASS
+
+* * PASS
+--------------------------------------------------
+PUBLISHED PARAMETER INFO:
+
+# # # 55 Global Scope Parameters:
+Parameter ID:113291
+Name: Run
+Parameter Type: Boolean
+Values: Minimum = Off, Default = On, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:3545755
+Name: Host Sync
+Parameter Type: Boolean
+Values: Minimum = Off, Default = On, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:80802991
+Name: Softening
+Parameter Type: Generic
+Values: Minimum = 0.001, Default = 0.040, Maximum = 0.250
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:93832707
+Name: Bloom
+Parameter Type: Generic
+Values: Minimum = 0.00, Default = 34.00, Maximum = 100.00
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:94623616
+Name: Chaos
+Parameter Type: Generic
+Values: Minimum = 0.00, Default = 20.00, Maximum = 100.00
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:103667645
+Name: Mass 1
+Parameter Type: Generic
+Values: Minimum = 0.050, Default = 1.000, Maximum = 8.000
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:103667646
+Name: Mass 2
+Parameter Type: Generic
+Values: Minimum = 0.050, Default = 1.000, Maximum = 8.000
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:103667647
+Name: Mass 3
+Parameter Type: Generic
+Values: Minimum = 0.050, Default = 1.000, Maximum = 8.000
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:109641799
+Name: Speed
+Parameter Type: Generic
+Values: Minimum = 0.000, Default = 1.000, Maximum = 8.000
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:110621190
+Name: Trail Seconds
+Parameter Type: Generic
+Values: Minimum = 5.00, Default = 30.00, Maximum = 60.00
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:152823213
+Name: Strum Unit
+Parameter Type: Indexed
+Values: Minimum = Milliseconds, Default = Milliseconds, Maximum = Bar Fraction
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 3
+Value: 0,  String: Milliseconds
+Value: 1,  String: Beats
+Value: 2,  String: Bar Fraction
+  -parameter PASS
+
+Parameter ID:196613119
+Name: Time Sig Source
+Parameter Type: Indexed
+Values: Minimum = Host, Default = Host, Maximum = Manual
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 2
+Value: 0,  String: Host
+Value: 1,  String: Manual
+  -parameter PASS
+
+Parameter ID:280523342
+Name: Gravity
+Parameter Type: Generic
+Values: Minimum = 0.010, Default = 0.650, Maximum = 3.000
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:443091560
+Name: Strum Amount
+Parameter Type: Generic
+Values: Minimum = 0.000, Default = 0.062, Maximum = 4.000
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:570775279
+Name: Planet 1 Octave
+Parameter Type: Generic
+Values: Minimum = -4, Default = 0, Maximum = 4
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:570775280
+Name: Planet 2 Octave
+Parameter Type: Generic
+Values: Minimum = -4, Default = 0, Maximum = 4
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:570775281
+Name: Planet 3 Octave
+Parameter Type: Generic
+Values: Minimum = -4, Default = 0, Maximum = 4
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:615647815
+Name: Time Sig Denominator
+Parameter Type: Indexed
+Values: Minimum = 1, Default = 4, Maximum = 16
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 5
+Value: 0,  String: 1
+Value: 1,  String: 2
+Value: 2,  String: 4
+Value: 3,  String: 8
+Value: 4,  String: 16
+  -parameter PASS
+
+Parameter ID:620476797
+Name: Planet 1 Root
+Parameter Type: Indexed
+Values: Minimum = C, Default = C, Maximum = B
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 12
+Value: 0,  String: C
+Value: 1,  String: C#
+Value: 2,  String: D
+Value: 3,  String: D#
+Value: 4,  String: E
+Value: 5,  String: F
+Value: 6,  String: F#
+Value: 7,  String: G
+Value: 8,  String: G#
+Value: 9,  String: A
+Value: 10,  String: A#
+Value: 11,  String: B
+  -parameter PASS
+
+Parameter ID:620476798
+Name: Planet 2 Root
+Parameter Type: Indexed
+Values: Minimum = C, Default = C, Maximum = B
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 12
+Value: 0,  String: C
+Value: 1,  String: C#
+Value: 2,  String: D
+Value: 3,  String: D#
+Value: 4,  String: E
+Value: 5,  String: F
+Value: 6,  String: F#
+Value: 7,  String: G
+Value: 8,  String: G#
+Value: 9,  String: A
+Value: 10,  String: A#
+Value: 11,  String: B
+  -parameter PASS
+
+Parameter ID:620476799
+Name: Planet 3 Root
+Parameter Type: Indexed
+Values: Minimum = C, Default = C, Maximum = B
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 12
+Value: 0,  String: C
+Value: 1,  String: C#
+Value: 2,  String: D
+Value: 3,  String: D#
+Value: 4,  String: E
+Value: 5,  String: F
+Value: 6,  String: F#
+Value: 7,  String: G
+Value: 8,  String: G#
+Value: 9,  String: A
+Value: 10,  String: A#
+Value: 11,  String: B
+  -parameter PASS
+
+Parameter ID:756110539
+Name: Planet 1 Trigger
+Parameter Type: Indexed
+Values: Minimum = Clock, Default = Clock, Maximum = Phase Steps
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 8
+Value: 0,  String: Clock
+Value: 1,  String: Plane Crossing
+Value: 2,  String: Close Approach
+Value: 3,  String: Turning Point
+Value: 4,  String: Apsis
+Value: 5,  String: Receding Threshold
+Value: 6,  String: Speed Peak
+Value: 7,  String: Phase Steps
+  -parameter PASS
+
+Parameter ID:756110540
+Name: Planet 2 Trigger
+Parameter Type: Indexed
+Values: Minimum = Clock, Default = Clock, Maximum = Phase Steps
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 8
+Value: 0,  String: Clock
+Value: 1,  String: Plane Crossing
+Value: 2,  String: Close Approach
+Value: 3,  String: Turning Point
+Value: 4,  String: Apsis
+Value: 5,  String: Receding Threshold
+Value: 6,  String: Speed Peak
+Value: 7,  String: Phase Steps
+  -parameter PASS
+
+Parameter ID:756110541
+Name: Planet 3 Trigger
+Parameter Type: Indexed
+Values: Minimum = Clock, Default = Clock, Maximum = Phase Steps
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 8
+Value: 0,  String: Clock
+Value: 1,  String: Plane Crossing
+Value: 2,  String: Close Approach
+Value: 3,  String: Turning Point
+Value: 4,  String: Apsis
+Value: 5,  String: Receding Threshold
+Value: 6,  String: Speed Peak
+Value: 7,  String: Phase Steps
+  -parameter PASS
+
+Parameter ID:782772770
+Name: Time Sig Numerator
+Parameter Type: Indexed
+Values: Minimum = 1, Default = 4, Maximum = 16
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 16
+Value: 0,  String: 1
+Value: 1,  String: 2
+Value: 2,  String: 3
+Value: 3,  String: 4
+Value: 4,  String: 5
+Value: 5,  String: 6
+Value: 6,  String: 7
+Value: 7,  String: 8
+Value: 8,  String: 9
+Value: 9,  String: 10
+Value: 10,  String: 11
+Value: 11,  String: 12
+Value: 12,  String: 13
+Value: 13,  String: 14
+Value: 14,  String: 15
+Value: 15,  String: 16
+  -parameter PASS
+
+Parameter ID:895209570
+Name: Planet 1 Enabled
+Parameter Type: Boolean
+Values: Minimum = Off, Default = On, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:895209571
+Name: Planet 2 Enabled
+Parameter Type: Boolean
+Values: Minimum = Off, Default = On, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:895209572
+Name: Planet 3 Enabled
+Parameter Type: Boolean
+Values: Minimum = Off, Default = On, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:928616384
+Name: Auto Reset Bars
+Parameter Type: Indexed
+Values: Minimum = 1/4, Default = 1, Maximum = 16
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 7
+Value: 0,  String: 1/4
+Value: 1,  String: 1/2
+Value: 2,  String: 1
+Value: 3,  String: 2
+Value: 4,  String: 4
+Value: 5,  String: 8
+Value: 6,  String: 16
+  -parameter PASS
+
+Parameter ID:1106604894
+Name: Chord Root
+Parameter Type: Indexed
+Values: Minimum = C, Default = C, Maximum = B
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 12
+Value: 0,  String: C
+Value: 1,  String: C#
+Value: 2,  String: D
+Value: 3,  String: D#
+Value: 4,  String: E
+Value: 5,  String: F
+Value: 6,  String: F#
+Value: 7,  String: G
+Value: 8,  String: G#
+Value: 9,  String: A
+Value: 10,  String: A#
+Value: 11,  String: B
+  -parameter PASS
+
+Parameter ID:1167385311
+Name: Factory Preset
+Parameter Type: Indexed
+Values: Minimum = Preset 1, Default = Preset 1, Maximum = Preset 24
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 24
+Value: 0,  String: Preset 1
+Value: 1,  String: Preset 2
+Value: 2,  String: Preset 3
+Value: 3,  String: Preset 4
+Value: 4,  String: Preset 5
+Value: 5,  String: Preset 6
+Value: 6,  String: Preset 7
+Value: 7,  String: Preset 8
+Value: 8,  String: Preset 9
+Value: 9,  String: Preset 10
+Value: 10,  String: Preset 11
+Value: 11,  String: Preset 12
+Value: 12,  String: Preset 13
+Value: 13,  String: Preset 14
+Value: 14,  String: Preset 15
+Value: 15,  String: Preset 16
+Value: 16,  String: Preset 17
+Value: 17,  String: Preset 18
+Value: 18,  String: Preset 19
+Value: 19,  String: Preset 20
+Value: 20,  String: Preset 21
+Value: 21,  String: Preset 22
+Value: 22,  String: Preset 23
+Value: 23,  String: Preset 24
+  -parameter PASS
+
+Parameter ID:1531900796
+Name: Planet 1 Length Grid
+Parameter Type: Indexed
+Values: Minimum = Continuous (Legacy), Default = Straight Notes, Maximum = Straight Notes
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 2
+Value: 0,  String: Continuous (Legacy)
+Value: 1,  String: Straight Notes
+  -parameter PASS
+
+Parameter ID:1531900797
+Name: Planet 2 Length Grid
+Parameter Type: Indexed
+Values: Minimum = Continuous (Legacy), Default = Straight Notes, Maximum = Straight Notes
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 2
+Value: 0,  String: Continuous (Legacy)
+Value: 1,  String: Straight Notes
+  -parameter PASS
+
+Parameter ID:1531900798
+Name: Planet 3 Length Grid
+Parameter Type: Indexed
+Values: Minimum = Continuous (Legacy), Default = Straight Notes, Maximum = Straight Notes
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 2
+Value: 0,  String: Continuous (Legacy)
+Value: 1,  String: Straight Notes
+  -parameter PASS
+
+Parameter ID:1552717032
+Name: Density
+Parameter Type: Generic
+Values: Minimum = 0.00, Default = 80.00, Maximum = 100.00
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:1648854240
+Name: Auto Reset
+Parameter Type: Boolean
+Values: Minimum = Off, Default = Off, Maximum = On
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:1706758285
+Name: MIDI Input
+Parameter Type: Indexed
+Values: Minimum = Off, Default = Off, Maximum = Gate
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 3
+Value: 0,  String: Off
+Value: 1,  String: Transpose
+Value: 2,  String: Gate
+  -parameter PASS
+
+Parameter ID:1992246467
+Name: Planet 1 Pitch Map
+Parameter Type: Indexed
+Values: Minimum = Barycentric Radius, Default = Barycentric Radius, Maximum = Angular Momentum
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 9
+Value: 0,  String: Barycentric Radius
+Value: 1,  String: Nearest Body
+Value: 2,  String: Plane Distance
+Value: 3,  String: Speed
+Value: 4,  String: Orbital Phase
+Value: 5,  String: Radial Velocity
+Value: 6,  String: Relative Speed
+Value: 7,  String: Acceleration
+Value: 8,  String: Angular Momentum
+  -parameter PASS
+
+Parameter ID:1992246468
+Name: Planet 2 Pitch Map
+Parameter Type: Indexed
+Values: Minimum = Barycentric Radius, Default = Barycentric Radius, Maximum = Angular Momentum
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 9
+Value: 0,  String: Barycentric Radius
+Value: 1,  String: Nearest Body
+Value: 2,  String: Plane Distance
+Value: 3,  String: Speed
+Value: 4,  String: Orbital Phase
+Value: 5,  String: Radial Velocity
+Value: 6,  String: Relative Speed
+Value: 7,  String: Acceleration
+Value: 8,  String: Angular Momentum
+  -parameter PASS
+
+Parameter ID:1992246469
+Name: Planet 3 Pitch Map
+Parameter Type: Indexed
+Values: Minimum = Barycentric Radius, Default = Barycentric Radius, Maximum = Angular Momentum
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 9
+Value: 0,  String: Barycentric Radius
+Value: 1,  String: Nearest Body
+Value: 2,  String: Plane Distance
+Value: 3,  String: Speed
+Value: 4,  String: Orbital Phase
+Value: 5,  String: Radial Velocity
+Value: 6,  String: Relative Speed
+Value: 7,  String: Acceleration
+Value: 8,  String: Angular Momentum
+  -parameter PASS
+
+Parameter ID:2058515044
+Name: Planet 1 Length Map
+Parameter Type: Indexed
+Values: Minimum = Barycentric Radius, Default = Speed, Maximum = Angular Momentum
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 9
+Value: 0,  String: Barycentric Radius
+Value: 1,  String: Nearest Body
+Value: 2,  String: Plane Distance
+Value: 3,  String: Speed
+Value: 4,  String: Orbital Phase
+Value: 5,  String: Radial Velocity
+Value: 6,  String: Relative Speed
+Value: 7,  String: Acceleration
+Value: 8,  String: Angular Momentum
+  -parameter PASS
+
+Parameter ID:2058515045
+Name: Planet 2 Length Map
+Parameter Type: Indexed
+Values: Minimum = Barycentric Radius, Default = Speed, Maximum = Angular Momentum
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 9
+Value: 0,  String: Barycentric Radius
+Value: 1,  String: Nearest Body
+Value: 2,  String: Plane Distance
+Value: 3,  String: Speed
+Value: 4,  String: Orbital Phase
+Value: 5,  String: Radial Velocity
+Value: 6,  String: Relative Speed
+Value: 7,  String: Acceleration
+Value: 8,  String: Angular Momentum
+  -parameter PASS
+
+Parameter ID:2058515046
+Name: Planet 3 Length Map
+Parameter Type: Indexed
+Values: Minimum = Barycentric Radius, Default = Speed, Maximum = Angular Momentum
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 9
+Value: 0,  String: Barycentric Radius
+Value: 1,  String: Nearest Body
+Value: 2,  String: Plane Distance
+Value: 3,  String: Speed
+Value: 4,  String: Orbital Phase
+Value: 5,  String: Radial Velocity
+Value: 6,  String: Relative Speed
+Value: 7,  String: Acceleration
+Value: 8,  String: Angular Momentum
+  -parameter PASS
+
+Parameter ID:2058515292
+Name: Planet 1 Length Max
+Parameter Type: Generic
+Values: Minimum = 0.020, Default = 0.200, Maximum = 8.000
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:2058515293
+Name: Planet 2 Length Max
+Parameter Type: Generic
+Values: Minimum = 0.020, Default = 0.200, Maximum = 8.000
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:2058515294
+Name: Planet 3 Length Max
+Parameter Type: Generic
+Values: Minimum = 0.020, Default = 0.200, Maximum = 8.000
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:2058522670
+Name: Planet 1 Length Min
+Parameter Type: Generic
+Values: Minimum = 0.020, Default = 0.200, Maximum = 8.000
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:2058522671
+Name: Planet 2 Length Min
+Parameter Type: Generic
+Values: Minimum = 0.020, Default = 0.200, Maximum = 8.000
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:2058522672
+Name: Planet 3 Length Min
+Parameter Type: Generic
+Values: Minimum = 0.020, Default = 0.200, Maximum = 8.000
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:2072035321
+Name: Planet 1 Scale
+Parameter Type: Indexed
+Values: Minimum = Major, Default = Minor Pentatonic, Maximum = Custom
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 15
+Value: 0,  String: Major
+Value: 1,  String: Natural Minor
+Value: 2,  String: Dorian
+Value: 3,  String: Phrygian
+Value: 4,  String: Lydian
+Value: 5,  String: Mixolydian
+Value: 6,  String: Locrian
+Value: 7,  String: Major Pentatonic
+Value: 8,  String: Minor Pentatonic
+Value: 9,  String: Blues
+Value: 10,  String: Chromatic
+Value: 11,  String: Hungarian Minor
+Value: 12,  String: Whole Tone
+Value: 13,  String: Diminished
+Value: 14,  String: Custom
+  -parameter PASS
+
+Parameter ID:2072035322
+Name: Planet 2 Scale
+Parameter Type: Indexed
+Values: Minimum = Major, Default = Minor Pentatonic, Maximum = Custom
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 15
+Value: 0,  String: Major
+Value: 1,  String: Natural Minor
+Value: 2,  String: Dorian
+Value: 3,  String: Phrygian
+Value: 4,  String: Lydian
+Value: 5,  String: Mixolydian
+Value: 6,  String: Locrian
+Value: 7,  String: Major Pentatonic
+Value: 8,  String: Minor Pentatonic
+Value: 9,  String: Blues
+Value: 10,  String: Chromatic
+Value: 11,  String: Hungarian Minor
+Value: 12,  String: Whole Tone
+Value: 13,  String: Diminished
+Value: 14,  String: Custom
+  -parameter PASS
+
+Parameter ID:2072035323
+Name: Planet 3 Scale
+Parameter Type: Indexed
+Values: Minimum = Major, Default = Minor Pentatonic, Maximum = Custom
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 15
+Value: 0,  String: Major
+Value: 1,  String: Natural Minor
+Value: 2,  String: Dorian
+Value: 3,  String: Phrygian
+Value: 4,  String: Lydian
+Value: 5,  String: Mixolydian
+Value: 6,  String: Locrian
+Value: 7,  String: Major Pentatonic
+Value: 8,  String: Minor Pentatonic
+Value: 9,  String: Blues
+Value: 10,  String: Chromatic
+Value: 11,  String: Hungarian Minor
+Value: 12,  String: Whole Tone
+Value: 13,  String: Diminished
+Value: 14,  String: Custom
+  -parameter PASS
+
+Parameter ID:2093049422
+Name: Chord Scale
+Parameter Type: Indexed
+Values: Minimum = Major, Default = Minor Pentatonic, Maximum = Custom
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 15
+Value: 0,  String: Major
+Value: 1,  String: Natural Minor
+Value: 2,  String: Dorian
+Value: 3,  String: Phrygian
+Value: 4,  String: Lydian
+Value: 5,  String: Mixolydian
+Value: 6,  String: Locrian
+Value: 7,  String: Major Pentatonic
+Value: 8,  String: Minor Pentatonic
+Value: 9,  String: Blues
+Value: 10,  String: Chromatic
+Value: 11,  String: Hungarian Minor
+Value: 12,  String: Whole Tone
+Value: 13,  String: Diminished
+Value: 14,  String: Custom
+  -parameter PASS
+
+Parameter ID:2093572493
+Name: Chord Strum
+Parameter Type: Generic
+Values: Minimum = 0, Default = 24, Maximum = 120
+Flags: Values Have Strings, High Resolution, Can Ramp, Readable, Writable 
+  -parameter PASS
+
+Parameter ID:2103170994
+Name: Voicing Mode
+Parameter Type: Indexed
+Values: Minimum = Independent, Default = Independent, Maximum = Strum
+Flags: Values Have Strings, High Resolution, Readable, Writable 
+Parameter has Value Strings
+Num Strings = 3
+Value: 0,  String: Independent
+Value: 1,  String: Chord
+Value: 2,  String: Strum
+  -parameter PASS
+
+Testing that parameters retain value across reset and initialization
+  PASS
+
+* * PASS
+--------------------------------------------------
+AU VALIDATION SUCCEEDED.
+--------------------------------------------------

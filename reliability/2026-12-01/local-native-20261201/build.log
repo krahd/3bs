@@ -1,0 +1,543 @@
+-- The C compiler identification is AppleClang 21.0.0.21000401
+-- The CXX compiler identification is AppleClang 21.0.0.21000401
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found Python3: /opt/homebrew/Frameworks/Python.framework/Versions/3.15/bin/python3.15 (found version "3.15.2") found components: Interpreter
+-- The OBJC compiler identification is AppleClang 21.0.0.21000401
+-- Detecting OBJC compiler ABI info
+-- Detecting OBJC compiler ABI info - done
+-- Check for working OBJC compiler: /usr/bin/cc - skipped
+-- The OBJCXX compiler identification is AppleClang 21.0.0.21000401
+-- Detecting OBJCXX compiler ABI info
+-- Detecting OBJCXX compiler ABI info - done
+-- Check for working OBJCXX compiler: /usr/bin/clang++ - skipped
+-- Configuring juceaide
+-- Building juceaide
+-- Exporting juceaide
+-- Testing juceaide
+-- Finished setting up juceaide
+-- Configuring done (40.8s)
+-- Generating done (0.2s)
+-- Build files have been written to: /Users/tom/tom-repos/projects/3bs/build/native-qualification-20261201
+[  0%] Building CXX object CMakeFiles/threebs_input_key_ledger_tests.dir/tests/InputKeyLedgerTests.cpp.o
+[  2%] Building CXX object CMakeFiles/threebs_presentation_model.dir/src/render/CameraController.cpp.o
+[  2%] Building CXX object CMakeFiles/threebs_command_mailbox_tests.dir/tests/CommandMailboxTests.cpp.o
+[  2%] Building CXX object CMakeFiles/threebs_core.dir/src/core/MusicEngine.cpp.o
+[  3%] Building CXX object CMakeFiles/threebs_presentation_model.dir/src/render/PresentationState.cpp.o
+[  3%] Linking CXX executable threebs_command_mailbox_tests
+[  3%] Building CXX object CMakeFiles/threebs_core.dir/src/core/Scale.cpp.o
+[  4%] Linking CXX executable threebs_input_key_ledger_tests
+[  4%] Built target threebs_command_mailbox_tests
+[  4%] Linking CXX static library libthreebs_presentation_model.a
+[  4%] Generating juce_binarydata_ThreeBSAssets/JuceLibraryCode/BinaryData1.cpp, juce_binarydata_ThreeBSAssets/JuceLibraryCode/BinaryData2.cpp, juce_binarydata_ThreeBSAssets/JuceLibraryCode/BinaryData3.cpp, juce_binarydata_ThreeBSAssets/JuceLibraryCode/BinaryData4.cpp, juce_binarydata_ThreeBSAssets/JuceLibraryCode/BinaryData5.cpp, juce_binarydata_ThreeBSAssets/JuceLibraryCode/BinaryData.h
+[  4%] Built target threebs_input_key_ledger_tests
+[  5%] Building VST3 manifest helper for ThreeBSVST3
+-- The C compiler identification is AppleClang 21.0.0.21000401
+[  6%] Building CXX object CMakeFiles/ThreeBSAssets.dir/juce_binarydata_ThreeBSAssets/JuceLibraryCode/BinaryData1.cpp.o
+[  6%] Building CXX object CMakeFiles/ThreeBSAssets.dir/juce_binarydata_ThreeBSAssets/JuceLibraryCode/BinaryData2.cpp.o
+[  6%] Building CXX object CMakeFiles/ThreeBSAssets.dir/juce_binarydata_ThreeBSAssets/JuceLibraryCode/BinaryData3.cpp.o
+-- The CXX compiler identification is AppleClang 21.0.0.21000401
+-- Detecting C compiler ABI info
+[  7%] Building CXX object CMakeFiles/ThreeBSAssets.dir/juce_binarydata_ThreeBSAssets/JuceLibraryCode/BinaryData4.cpp.o
+[  7%] Building CXX object CMakeFiles/threebs_core.dir/src/core/ThreeBodySimulation.cpp.o
+[  7%] Building CXX object CMakeFiles/ThreeBSAssets.dir/juce_binarydata_ThreeBSAssets/JuceLibraryCode/BinaryData5.cpp.o
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+[  7%] Linking CXX static library libThreeBSAssets.a
+[  8%] Linking CXX static library libthreebs_core.a
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/tom/tom-repos/projects/3bs/build/native-qualification-20261201/src/plugin/ThreeBSVST3_artefacts/JuceLibraryCode/vst3_helper
+make[3]: warning: jobserver unavailable: using -j1.  Add `+' to parent make rule.
+[ 50%] Building CXX object CMakeFiles/vst3_helper.dir/Users/tom/tom-repos/projects/3bs/external/JUCE/modules/juce_audio_plugin_client/VST3/juce_VST3ManifestHelper.cpp.o
+[  8%] Built target threebs_presentation_model
+[  8%] Building CXX object src/plugin/CMakeFiles/threebs_allocation_probe.dir/__/__/tests/AllocationProbe.cpp.o
+[  8%] Built target threebs_core
+[  8%] Building CXX object CMakeFiles/threebs_core_tests.dir/tests/CoreTests.cpp.o
+[  8%] Linking CXX shared library libthreebs_allocation_probe.dylib
+[  8%] Built target threebs_allocation_probe
+[  9%] Building CXX object CMakeFiles/threebs_core_regression_tests.dir/tests/CoreRegressionTests.cpp.o
+[100%] Linking CXX executable vst3_helper
+[100%] Built target vst3_helper
+[  9%] Built target ThreeBSVST3_vst3_helper
+[  9%] Built target ThreeBSAssets
+[ 10%] Building CXX object CMakeFiles/threebs_numerical_tests.dir/tests/NumericalTests.cpp.o
+[ 10%] Building CXX object CMakeFiles/threebs_core_realtime_profile.dir/tests/CoreRealtimeProfile.cpp.o
+[ 11%] Linking CXX executable threebs_core_tests
+[ 11%] Linking CXX executable threebs_numerical_tests
+[ 11%] Built target threebs_core_tests
+[ 11%] Built target threebs_numerical_tests
+[ 11%] Linking CXX executable threebs_core_realtime_profile
+[ 11%] Building CXX object CMakeFiles/threebs_standalone_tests.dir/tests/StandaloneTests.cpp.o
+[ 11%] Building CXX object CMakeFiles/threebs_renderer_data_tests.dir/tests/RendererDataTests.cpp.o
+[ 11%] Linking CXX executable threebs_core_regression_tests
+[ 11%] Built target threebs_core_realtime_profile
+[ 11%] Building OBJCXX object src/render/CMakeFiles/threebs_presentation.dir/MetalSceneComponent.mm.o
+[ 11%] Built target threebs_core_regression_tests
+[ 12%] Building CXX object src/standalone/CMakeFiles/threebs_standalone_runtime_tests.dir/__/__/tests/StandaloneRuntimeTests.cpp.o
+[ 12%] Linking CXX executable threebs_renderer_data_tests
+[ 12%] Built target threebs_renderer_data_tests
+[ 12%] Building CXX object src/render/CMakeFiles/threebs_presentation.dir/__/ui/AdvancedStateEditor.cpp.o
+[ 13%] Linking CXX executable threebs_standalone_tests
+[ 13%] Built target threebs_standalone_tests
+[ 13%] Building OBJCXX object src/standalone/CMakeFiles/threebs_standalone_runtime_tests.dir/__/__/external/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o
+[ 14%] Building OBJCXX object src/standalone/CMakeFiles/threebs_standalone_runtime_tests.dir/__/__/external/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 15%] Building CXX object src/render/CMakeFiles/threebs_presentation.dir/__/ui/AdvancedConfigurationEditor.cpp.o
+[ 15%] Building CXX object src/render/CMakeFiles/threebs_presentation.dir/__/ui/ArtworkPanel.cpp.o
+[ 16%] Building CXX object src/render/CMakeFiles/threebs_presentation.dir/__/ui/PresetCatalog.cpp.o
+[ 16%] Building CXX object src/render/CMakeFiles/threebs_presentation.dir/__/ui/UserConfiguration.cpp.o
+[ 16%] Building OBJCXX object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o
+[ 16%] Building CXX object src/standalone/CMakeFiles/threebs_standalone_runtime_tests.dir/__/__/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 16%] Building OBJCXX object src/standalone/CMakeFiles/threebs_standalone_runtime_tests.dir/__/__/external/JUCE/modules/juce_core/juce_core.mm.o
+[ 17%] Building CXX object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+[ 18%] Building OBJCXX object src/standalone/CMakeFiles/threebs_standalone_runtime_tests.dir/__/__/external/JUCE/modules/juce_events/juce_events.mm.o
+[ 18%] Building CXX object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 18%] Building CXX object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 19%] Building CXX object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 19%] Building OBJCXX object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 19%] Building CXX object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 20%] Building C object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 20%] Building OBJCXX object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics.mm.o
+[ 20%] Linking CXX executable threebs_standalone_runtime_tests
+[ 20%] Built target threebs_standalone_runtime_tests
+[ 21%] Building OBJCXX object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_events/juce_events.mm.o
+[ 21%] Building CXX object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 21%] Building OBJCXX object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_core/juce_core.mm.o
+[ 22%] Building OBJCXX object src/render/CMakeFiles/threebs_presentation.dir/__/__/external/JUCE/modules/juce_data_structures/juce_data_structures.mm.o
+[ 22%] Linking CXX static library libthreebs_presentation.a
+[ 22%] Built target threebs_presentation
+[ 22%] Generating threebs_ui_smoke_artefacts/JuceLibraryCode/threebs_ui_smoke/PkgInfo
+[ 22%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/PluginEditor.cpp.o
+[ 22%] Building OBJCXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/tests/MetalSmoke.mm.o
+[ 22%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU.dir/PluginEditor.cpp.o
+[ 22%] Building CXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/tests/UiSmoke.cpp.o
+/Users/tom/tom-repos/projects/3bs/tests/UiSmoke.cpp:211:60: warning: 'userArea' is deprecated: Use userBounds [-Wdeprecated-declarations]
+  211 |         const auto desktop = display != nullptr ? display->userArea : juce::Rectangle<int>{0, 0, 1024, 768};
+      |                                                            ^
+/Users/tom/tom-repos/projects/3bs/external/JUCE/modules/juce_gui_basics/desktop/juce_Displays.h:74:11: note: 'userArea' has been explicitly marked deprecated here
+   74 |         [[deprecated ("Use userBounds")]] Rectangle<int> userArea;
+      |           ^
+[ 23%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/PluginProcessor.cpp.o
+[ 23%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU.dir/PluginProcessor.cpp.o
+1 warning generated.
+[ 24%] Building OBJCXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o
+[ 25%] Building OBJCXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o
+/Users/tom/tom-repos/projects/3bs/src/plugin/PluginProcessor.cpp:329:23: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  329 |         if (values[i] != parameterBaseline_[i]) changed |= std::uint64_t{1} << i;
+      |             ~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/src/plugin/PluginProcessor.cpp:629:35: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  629 |                     if (values[i] != activeParameters_[i]) activeChangedMask_ |= std::uint64_t{1} << i;
+      |                         ~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/src/plugin/PluginProcessor.cpp:917:117: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  917 |     camera.autoFrame = property("cameraAutoFrame", schema < 4 ? 1 : static_cast<int>(camera.autoFrame), 0, 1, true) != 0;
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~
+/Users/tom/tom-repos/projects/3bs/src/plugin/PluginProcessor.cpp:918:167: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  918 |     candidate.presentation.n/Users/tom/tom-repos/projects/3bs/src/plugin/PluginProcessor.cppotePaneMinimized = :329:23: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  329property("n |         otePaneMinimized", schemaif  <( 4v ? 0 alues[i] != pa: static_cast<int>(candidate.presentation.notePaneMinimized), 0, 1, true) != 0;
+      |                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~
+rameterBaseline_[i]) changed |= std::uint64_t{1} << i;
+      |             ~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/src/plugin/PluginProcessor.cpp:965:47: warning: arithmetic between different enumeration types ('threebs::ThreeBSProcessor::ParameterIndex' and 'threebs::ThreeBSProcessor::VoiceField') is deprecated [-Wdeprecated-enum-enum-conversion]
+  965 |         incoming[ChordRoot] = incoming[Voice1 + Root]; incoming[ChordScale] = incoming[Voice1 + Scale];
+      |                                        ~~~~~~ ^ ~~~~
+/Users/tom/tom-repos/projects/3bs/src/plugin/PluginProcessor.cpp:965:95: warning: arithmetic between different enumeration types ('threebs::ThreeBSProcessor::ParameterIndex' and 'threebs::ThreeBSProcessor::VoiceField') is deprecated [-Wdeprecated-enum-enum-conversion]
+  965 |         incoming[ChordRoot] = incoming[Voice1 + Root]; incoming[ChordScale] = incoming[Voice1 + Scale];
+      |                                                                                        ~~~~~~ ^ ~~~~~
+/Users/tom/tom-repos/projects/3bs/src/plugin/PluginProcessor.cpp:629:35: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  629 |                     if (values[i] != activeParameters_[i]) activeChangedMask_ |= std::uint64_t{1} << i;
+      |                         ~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/src/plugin/PluginProcessor.cpp:917:117: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  917 |     camera.autoFrame = property("cameraAutoFrame", schema < 4 ? 1 : static_cast<int>(camera.autoFrame), 0, 1, true) != 0;
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~
+/Users/tom/tom-repos/projects/3bs/src/plugin/PluginProcessor.cpp:918:167: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  918 |     candidate.presentation.notePaneMinimized = property("notePaneMinimized", schema < 4 ? 0 : static_cast<int>(candidate.presentation.notePaneMinimized), 0, 1, true) != 0;
+      |                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~
+/Users/tom/tom-repos/projects/3bs/src/plugin/PluginProcessor.cpp:965:47: warning: arithmetic between different enumeration types ('threebs::ThreeBSProcessor::ParameterIndex' and 'threebs::ThreeBSProcessor::VoiceField') is deprecated [-Wdeprecated-enum-enum-conversion]
+  965 |         incoming[ChordRoot] = incoming[Voice1 + Root]; incoming[ChordScale] = incoming[Voice1 + Scale];
+      |                                        ~~~~~~ ^ ~~~~
+/Users/tom/tom-repos/projects/3bs/src/plugin/PluginProcessor.cpp:965:95: warning: arithmetic between different enumeration types ('threebs::ThreeBSProcessor::ParameterIndex' and 'threebs::ThreeBSProcessor::VoiceField') is deprecated [-Wdeprecated-enum-enum-conversion]
+  965 |         incoming[ChordRoot] = incoming[Voice1 + Root]; incoming[ChordScale] = incoming[Voice1 + Scale];
+      |                                                                                        ~~~~~~ ^ ~~~~~
+6 warnings generated.
+6 warnings generated.
+[ 25%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o
+[ 26%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o
+[ 26%] Building CXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+[ 26%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o
+[ 26%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o
+[ 26%] Building CXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+[ 27%] Building CXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 27%] Building CXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 28%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+[ 28%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+[ 28%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 29%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 29%] Building CXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 30%] Building CXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 30%] Building CXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 31%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 31%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 31%] Building CXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 32%] Building OBJCXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 32%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 32%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 32%] Building OBJCXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 32%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 33%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 33%] Building CXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 34%] Building CXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 35%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 35%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 35%] Building C object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 36%] Building OBJCXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics.mm.o
+[ 36%] Building C object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 36%] Building OBJCXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics.mm.o
+[ 36%] Building C object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 36%] Building C object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 37%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics.mm.o
+[ 37%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics.mm.o
+[ 37%] Building OBJCXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_events/juce_events.mm.o
+[ 38%] Building OBJCXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_events/juce_events.mm.o
+[ 38%] Building CXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 39%] Building OBJCXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_core/juce_core.mm.o
+[ 39%] Building CXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 40%] Building OBJCXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_core/juce_core.mm.o
+[ 40%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_events/juce_events.mm.o
+[ 41%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_events/juce_events.mm.o
+[ 42%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 42%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 42%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_core/juce_core.mm.o
+[ 42%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_core/juce_core.mm.o
+[ 42%] Building OBJCXX object src/render/CMakeFiles/threebs_ui_smoke.dir/__/__/external/JUCE/modules/juce_data_structures/juce_data_structures.mm.o
+[ 42%] Building OBJCXX object src/render/CMakeFiles/threebs_metal_smoke.dir/__/__/external/JUCE/modules/juce_data_structures/juce_data_structures.mm.o
+Copying OS X content src/render/threebs_ui_smoke_artefacts/Release/3bs UI Acceptance.app/Contents/Resources/RecentFilesMenuTemplate.nib
+[ 43%] Linking CXX executable "threebs_ui_smoke_artefacts/Release/3bs UI Acceptance.app/Contents/MacOS/3bs UI Acceptance"
+[ 43%] Built target threebs_ui_smoke
+[ 44%] Generating ThreeBSStandalone_artefacts/JuceLibraryCode/ThreeBSStandalone/PkgInfo
+[ 44%] Building CXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/Main.cpp.o
+In file included from /Users/tom/tom-repos/projects/3bs/src/standalone/Main.cpp:6:
+In file included from /Users/tom/tom-repos/projects/3bs/src/standalone/../standalone/StandaloneRuntime.h:7:
+/Users/tom/tom-repos/projects/3bs/src/standalone/../standalone/StandaloneTimeline.h:85:37: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+   85 |         || previous.chordStrumValue != next.chordStrumValue
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/src/standalone/../standalone/StandaloneTimeline.h:86:44: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+   86 |         || previous.chordStrumMilliseconds != next.chordStrumMilliseconds
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /Users/tom/tom-repos/projects/3bs/src/standalone/Main.cpp:4:
+In file included from /Users/tom/tom-repos/projects/3bs/src/standalone/../core/MusicEngine.h:7:
+In file included from /Users/tom/tom-repos/projects/3bs/src/standalone/../core/Scale.h:6:
+/Users/tom/tom-repos/projects/3bs/src/standalone/../core/Types.h:144:55: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  144 |     bool operator==(const VoiceConfig&) const = default;
+      |                                                       ^
+/Users/tom/tom-repos/projects/3bs/src/standalone/../standalone/StandaloneTimeline.h:91:56: note: in defaulted equality comparison operator for 'VoiceConfig' first required here
+   91 |         result[body] = global || previous.voices[body] != next.voices[body];
+      |                                                        ^
+In file included from /Users/tom/tom-repos/projects/3bs/src/standalone/Main.cpp:4:
+In file included from /Users/tom/tom-repos/projects/3bs/src/standalone/../core/MusicEngine.h:7:
+In file included from /Users/tom/tom-repos/projects/3bs/src/standalone/../core/Scale.h:6:
+/Users/tom/tom-repos/projects/3bs/src/standalone/../core/Types.h:144:55: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  144 |     bool operator==(const VoiceConfig&) const = default;
+      |                                                       ^
+/Users/tom/tom-repos/projects/3bs/src/standalone/../core/Types.h:144:55: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  144 |     bool operator==(const VoiceConfig&) const = default;
+      |                                                       ^
+/Users/tom/tom-repos/projects/3bs/src/standalone/../core/Types.h:144:55: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  144 |     bool operator==(const VoiceConfig&) const = default;
+      |                                                       ^
+/Users/tom/tom-repos/projects/3bs/src/standalone/../core/Types.h:144:55: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  144 |     bool operator==(const VoiceConfig&) const = default;
+      |                                                       ^
+/Users/tom/tom-repos/projects/3bs/src/standalone/../core/Types.h:144:55: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  144 |     bool operator==(const VoiceConfig&) const = default;
+      |                                                       ^
+/Users/tom/tom-repos/projects/3bs/src/standalone/../core/Types.h:118:56: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  118 |     bool operator==(const CcLaneConfig&) const = default;
+      |                                                        ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/comp.h:26:16: note: in defaulted equality comparison operator for 'CcLaneConfig' first required here
+   26 |     return __x == __y;
+      |                ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__type_traits/invoke.h:90:10: note: in instantiation of function template specialization 'std::__equal_to::operator()<threebs::CcLaneConfig, threebs::CcLaneConfig>' requested here
+   90 |   return __builtin_invoke(std::forward<_Args>(__args)...);
+      |          ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/equal.h:184:15: note: in instantiation of function template specialization 'std::__invoke<std::__equal_to &, const threebs::CcLaneConfig &, const threebs::CcLaneConfig &>' requested here
+  184 |     if (!std::__invoke(__pred, std::__invoke(__proj1, *__first1), std::__invoke(__proj2, *__first2)))
+      |               ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/equal.h:207:15: note: in instantiation of function template specialization 'std::__equal_iter_impl<const threebs::CcLaneConfig *, const threebs::CcLaneConfig *, const threebs::CcLaneConfig *, std::__equal_to, std::__identity, std::__identity>' requested here
+  207 |   return std::__equal_iter_impl(
+      |               ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__algorithm/equal.h:214:15: note: in instantiation of function template specialization 'std::equal<const threebs::CcLaneConfig *, const threebs::CcLaneConfig *, std::__equal_to>' requested here
+  214 |   return std::equal(__first1, __last1, __first2, __equal_to());
+      |               ^
+/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/array:480:15: note: in instantiation of function template specialization 'std::equal<const threebs::CcLaneConfig *, const threebs::CcLaneConfig *>' requested here
+  480 |   return std::equal(__x.begin(), __x.end(), __y.begin());
+      |               ^
+/Users/tom/tom-repos/projects/3bs/src/standalone/../core/Types.h:144:55: note: in instantiation of function template specialization 'std::__1::operator==<threebs::CcLaneConfig, 2UL>' requested here
+  144 |     bool operator==(const VoiceConfig&) const = default;
+      |                                                       ^
+/Users/tom/tom-repos/projects/3bs/src/standalone/../standalone/StandaloneTimeline.h:91:56: note: in defaulted equality comparison operator for 'VoiceConfig' first required here
+   91 |         result[body] = global || previous.voices[body] != next.voices[body];
+      |                                                        ^
+[ 44%] Linking CXX executable threebs_metal_smoke
+[ 44%] Built target threebs_metal_smoke
+[ 44%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_data_structures/juce_data_structures.mm.o
+/Users/tom/tom-repos/projects/3bs/src/standalone/Main.cpp:473:28: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  473 |             if (numbers[i] != lastNumberControls_[i]) *destinations[i] = numbers[i];
+      |                 ~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/src/standalone/Main.cpp:478:25: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  478 |             if (density != lastDensityControl_) voice.probability = density;
+      |                 ~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/src/standalone/Main.cpp:489:46: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  489 |             if (visible.minimumDurationBeats != previous.minimumDurationBeats) voice.minimumDurationBeats = visible.minimumDurationBeats;
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/src/standalone/Main.cpp:490:46: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  490 |             if (visible.maximumDurationBeats != previous.maximumDurationBeats) voice.maximumDurationBeats = visible.maximumDurationBeats;
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/src/standalone/Main.cpp:492:50: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  492 |                 if (visible.minimumDurationBeats != previous.minimumDurationBeats)
+      |                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/src/standalone/Main.cpp:511:22: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  511 |             if (mass != lastMassControls_[i]) {
+      |                 ~~~~ ^  ~~~~~~~~~~~~~~~~~~~~
+15 warnings generated.
+[ 45%] Building OBJCXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o
+[ 46%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless_ara.cpp.o
+[ 47%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_data_structures/juce_data_structures.mm.o
+[ 47%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless_lv2_libs.cpp.o
+[ 47%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless.mm.o
+[ 48%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 48%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless_ara.cpp.o
+[ 48%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless_lv2_libs.cpp.o
+[ 49%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless.mm.o
+[ 49%] Building CXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+[ 49%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o
+[ 49%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o
+[ 49%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 49%] Building CXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 50%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU.dir/__/__/external/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o
+[ 51%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o
+[ 52%] Building CXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 52%] Linking CXX static library "ThreeBSAU_artefacts/Release/libThe Three Body Solution_SharedCode.a"
+[ 52%] Built target ThreeBSAU
+[ 52%] Building CXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 52%] Building OBJCXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 52%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o
+[ 53%] Building CXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 53%] Building C object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 53%] Building OBJCXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics.mm.o
+[ 53%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3.dir/__/__/external/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o
+[ 54%] Building OBJCXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_events/juce_events.mm.o
+[ 54%] Building CXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 55%] Building OBJCXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_core/juce_core.mm.o
+[ 56%] Linking CXX static library "ThreeBSVST3_artefacts/Release/libThe Three Body Solution_SharedCode.a"
+[ 56%] Built target ThreeBSVST3
+[ 57%] Generating ThreeBSAU_artefacts/JuceLibraryCode/ThreeBSAU_AU/PkgInfo
+[ 57%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU_AU.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o
+[ 57%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU_AU.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o
+[ 58%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU_AU.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o
+[ 58%] Building CXX object src/plugin/CMakeFiles/ThreeBSAU_AU.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o
+[ 58%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU_AU.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o
+[ 59%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU_AU.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o
+[ 59%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU_AU.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o
+[ 59%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU_AU.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o
+[ 60%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU_AU.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o
+[ 60%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU_AU.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o
+[ 61%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSAU_AU.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o
+[ 61%] Linking CXX CFBundle shared module "ThreeBSAU_artefacts/Release/AU/The Three Body Solution.component/Contents/MacOS/The Three Body Solution"
+[ 61%] Building OBJCXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_data_structures/juce_data_structures.mm.o
+/Users/tom/tom-repos/projects/3bs/build/native-qualification-20261201/src/plugin/ThreeBSAU_artefacts/Release/AU/The Three Body Solution.component: replacing existing signature
+[ 61%] Built target ThreeBSAU_AU
+[ 61%] Generating ThreeBSVST3_artefacts/JuceLibraryCode/ThreeBSVST3_VST3/PkgInfo
+[ 61%] Building OBJCXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o
+[ 61%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3_VST3.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o
+[ 62%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3_VST3.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o
+[ 62%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3_VST3.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o
+[ 62%] Building CXX object src/plugin/CMakeFiles/ThreeBSVST3_VST3.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o
+[ 63%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3_VST3.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o
+[ 63%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3_VST3.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o
+[ 64%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3_VST3.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o
+[ 64%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3_VST3.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o
+[ 64%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3_VST3.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o
+[ 65%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3_VST3.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o
+[ 65%] Building OBJCXX object src/plugin/CMakeFiles/ThreeBSVST3_VST3.dir/__/__/external/JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o
+[ 66%] Building OBJCXX object src/standalone/CMakeFiles/ThreeBSStandalone.dir/__/__/external/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 66%] Building CXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/tests/LegacyStateTests.cpp.o
+[ 66%] Building OBJCXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o
+Copying OS X content src/standalone/ThreeBSStandalone_artefacts/Release/The Three Body Solution.app/Contents/Resources/RecentFilesMenuTemplate.nib
+[ 66%] Building CXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/tests/PluginTests.cpp.o
+[ 66%] Linking CXX executable "ThreeBSStandalone_artefacts/Release/The Three Body Solution.app/Contents/MacOS/The Three Body Solution"
+/Users/tom/tom-repos/projects/3bs/build/native-qualification-20261201/src/standalone/ThreeBSStandalone_artefacts/Release/The Three Body Solution.app: replacing existing signature
+[ 66%] Built target ThreeBSStandalone
+[ 66%] Building CXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/tests/ProcessorConcurrencyTests.cpp.o
+[ 67%] Building CXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+/Users/tom/tom-repos/projects/3bs/tests/ProcessorConcurrencyTests.cpp:68:52: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+   68 |                 && value.initial.bodies[body].mass == expected.initial.bodies[body].mass
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/tests/ProcessorConcurrencyTests.cpp:69:56: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+   69 |                 && value.baseInitial.bodies[body].mass == expected.baseInitial.bodies[body].mass;
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/tests/ProcessorConcurrencyTests.cpp:79:61: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+   79 |             matches = matches && snapshot.bodies[body].mass == expected.initial.bodies[body].mass;
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 68%] Building CXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/tests/PluginRegressionTests.cpp.o
+3 warnings generated.
+[ 69%] Building OBJCXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o
+[ 69%] Linking CXX CFBundle shared module "ThreeBSVST3_artefacts/Release/VST3/The Three Body Solution.vst3/Contents/MacOS/The Three Body Solution"
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:315:47: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  315 |     check(loaded.initial.bodies[0].position.x == expected.initial.bodies[0].position.x
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:316:58: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  316 |               && loaded.baseInitial.bodies[0].position.x == expected.baseInitial.bodies[0].position.x
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:317:54: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  317 |               && loaded.initial.bodies[1].velocity.z == expected.initial.bodies[1].velocity.z,
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:327:49: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  327 |     check(recalled.initial.bodies[0].position.x == expected.initial.bodies[0].position.x
+      |           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:328:60: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  328 |               && recalled.baseInitial.bodies[0].position.x == expected.baseInitial.bodies[0].position.x
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:329:56: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  329 |               && recalled.initial.bodies[1].velocity.z == expected.initial.bodies[1].velocity.z,
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:339:67: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  339 |                 return configuration.initial.bodies[0].position.x == value
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:340:71: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  340 |                     && configuration.baseInitial.bodies[0].position.x == value
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:341:67: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  341 |                     && configuration.initial.bodies[1].velocity.z == value
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:342:71: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  342 |                     && configuration.baseInitial.bodies[1].velocity.z == value;
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~~
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:405:88: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  405 |     check(after.initial.bodies[0].mass == 1000.0 && after.engine.voices[0].probability == 0.17
+      |                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:406:53: warning: comparing floating point with == or != is unsafe [-Wfloat-equal]
+  406 |               && after.engine.voices[1].probability == 0.83 && after.engine.voices[0].maximumDurationBeats == 32.0,
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^  ~~~~
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:605:5: warning: no previous prototype for function 'runPluginRegressions' [-Wmissing-prototypes]
+  605 | int runPluginRegressions() {
+      |     ^
+/Users/tom/tom-repos/projects/3bs/tests/PluginRegressionTests.cpp:605:1: note: declare 'static' if the function is not intended to be used outside of this translation unit
+  605 | int runPluginRegressions() {
+      | ^
+      | static 
+/Users/tom/tom-repos/projects/3bs/build/native-qualification-20261201/src/plugin/ThreeBSVST3_artefacts/Release/VST3/The Three Body Solution.vst3: code has no resources but signature indicates they must be present
+-- Replacing invalid signature with ad-hoc signature
+/Users/tom/tom-repos/projects/3bs/build/native-qualification-20261201/src/plugin/ThreeBSVST3_artefacts/Release/VST3/The Three Body Solution.vst3: replacing existing signature
+removing moduleinfo.json
+creating /Users/tom/tom-repos/projects/3bs/build/native-qualification-20261201/src/plugin/ThreeBSVST3_artefacts/Release/VST3/The Three Body Solution.vst3/Contents/Resources/moduleinfo.json
+/Users/tom/tom-repos/projects/3bs/build/native-qualification-20261201/src/plugin/ThreeBSVST3_artefacts/Release/VST3/The Three Body Solution.vst3: replacing existing signature
+[ 69%] Built target ThreeBSVST3_VST3
+[ 70%] Building CXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/tests/RealtimeProfile.cpp.o
+13 warnings generated.
+[ 70%] Building OBJCXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o
+[ 70%] Building CXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 70%] Building OBJCXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_gui_extra/juce_gui_extra.mm.o
+[ 70%] Building CXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+[ 70%] Building CXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+[ 70%] Building CXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_2.cpp.o
+[ 71%] Building CXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 72%] Building CXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 72%] Building CXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 73%] Building CXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_3.cpp.o
+[ 74%] Building CXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 74%] Building CXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 74%] Building CXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 74%] Building CXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_4.cpp.o
+[ 74%] Building OBJCXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 74%] Building CXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 75%] Building CXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 76%] Building CXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics_5.cpp.o
+[ 77%] Building OBJCXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 77%] Building OBJCXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 77%] Building OBJCXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 77%] Building CXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 77%] Building CXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 77%] Building CXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 77%] Building CXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp.o
+[ 78%] Building C object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 78%] Building OBJCXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics.mm.o
+[ 78%] Building C object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 79%] Building OBJCXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics.mm.o
+[ 80%] Building C object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 80%] Building OBJCXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics.mm.o
+[ 81%] Building C object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c.o
+[ 81%] Building OBJCXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_graphics/juce_graphics.mm.o
+[ 82%] Building OBJCXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_events/juce_events.mm.o
+[ 82%] Building CXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 82%] Building OBJCXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_core/juce_core.mm.o
+[ 82%] Building OBJCXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_events/juce_events.mm.o
+[ 82%] Building OBJCXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_events/juce_events.mm.o
+[ 82%] Building CXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 83%] Building OBJCXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_core/juce_core.mm.o
+[ 83%] Building OBJCXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_events/juce_events.mm.o
+[ 84%] Building CXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 84%] Building OBJCXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_core/juce_core.mm.o
+[ 85%] Building CXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_core/juce_core_CompilationTime.cpp.o
+[ 85%] Building OBJCXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_core/juce_core.mm.o
+[ 86%] Building OBJCXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_data_structures/juce_data_structures.mm.o
+[ 86%] Building OBJCXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o
+[ 86%] Building OBJCXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_data_structures/juce_data_structures.mm.o
+[ 86%] Building OBJCXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_data_structures/juce_data_structures.mm.o
+[ 86%] Building OBJCXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o
+[ 86%] Building OBJCXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o
+[ 86%] Building OBJCXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_data_structures/juce_data_structures.mm.o
+[ 87%] Building OBJCXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o
+[ 88%] Building OBJCXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_audio_utils/juce_audio_utils.mm.o
+[ 89%] Building OBJCXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o
+[ 90%] Building CXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless_ara.cpp.o
+[ 90%] Building CXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless_lv2_libs.cpp.o
+[ 90%] Building OBJCXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless.mm.o
+[ 90%] Building OBJCXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o
+[ 90%] Building OBJCXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_audio_processors/juce_audio_processors.mm.o
+[ 90%] Building CXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless_ara.cpp.o
+[ 91%] Building CXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless_lv2_libs.cpp.o
+[ 91%] Building OBJCXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless.mm.o
+[ 92%] Building OBJCXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 93%] Building CXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless_ara.cpp.o
+[ 93%] Building CXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless_lv2_libs.cpp.o
+[ 93%] Building OBJCXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless.mm.o
+[ 94%] Building CXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless_ara.cpp.o
+[ 94%] Building CXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless_lv2_libs.cpp.o
+[ 94%] Building OBJCXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_audio_processors_headless/juce_audio_processors_headless.mm.o
+[ 94%] Building OBJCXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 95%] Building OBJCXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 95%] Building OBJCXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o
+[ 96%] Building OBJCXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 97%] Building OBJCXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o
+[ 97%] Building OBJCXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o
+[ 97%] Building OBJCXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_audio_formats/juce_audio_formats.mm.o
+[ 98%] Building OBJCXX object src/plugin/CMakeFiles/threebs_legacy_state_tests.dir/__/__/external/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o
+[ 98%] Building OBJCXX object src/plugin/CMakeFiles/threebs_processor_concurrency_tests.dir/__/__/external/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o
+[ 98%] Building OBJCXX object src/plugin/CMakeFiles/threebs_plugin_tests.dir/__/__/external/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o
+[ 98%] Linking CXX executable threebs_legacy_state_tests
+[ 98%] Building OBJCXX object src/plugin/CMakeFiles/threebs_realtime_profile.dir/__/__/external/JUCE/modules/juce_audio_devices/juce_audio_devices.mm.o
+[ 98%] Built target threebs_legacy_state_tests
+[ 98%] Linking CXX executable threebs_processor_concurrency_tests
+[ 98%] Built target threebs_processor_concurrency_tests
+[ 99%] Linking CXX executable threebs_plugin_tests
+[ 99%] Built target threebs_plugin_tests
+[100%] Linking CXX executable threebs_realtime_profile
+[100%] Built target threebs_realtime_profile

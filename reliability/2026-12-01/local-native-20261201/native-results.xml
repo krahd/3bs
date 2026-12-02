@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="18"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="22"
+	timestamp="2026-12-01T20:04:31"
+	>
+	<testcase name="threebs_core_tests" classname="threebs_core_tests" time="0.477015" status="run">
+		<properties/>
+		<system-out>PASS testPcgSequence
+PASS testDeterministicSimulation
+PASS testEnergyAndSoftening
+PASS testConstrainedSystems
+PASS testInitialPlaneTilts
+PASS testSingleBodyRespawn
+PASS testScales
+PASS testBlockSizeIndependentMidi
+PASS testNoteCleanup
+PASS testPerVoiceGeneration
+PASS testChordAndStrumModes
+PASS testSnapshotQueue
+PASS testNoteVisualizationQueue
+PASS testCameraTargetAndHitTesting
+PASS testCameraMotion
+PASS testCameraAutoFraming
+PASS testCameraSanitization
+PASS testTrailHistory
+PASS testPresentationMigration
+PASS testOctaveTranspose
+PASS testDurationMapping
+PASS testGlobalChordFrame
+PASS testStrumBeatUnit
+PASS testBarAutoReset
+All core tests passed
+</system-out>
+	</testcase>
+	<testcase name="threebs_core_regression_tests" classname="threebs_core_regression_tests" time="0.538227" status="run">
+		<properties/>
+		<system-out>PASS configuration and sounding identity
+PASS pending transition cancellation
+PASS streaming and partition invariance
+PASS physical speed extrema
+PASS strum tempo and sample-rate changes
+PASS internal reset event revisions
+PASS invalid candidate rejection
+</system-out>
+	</testcase>
+	<testcase name="threebs_numerical_tests" classname="threebs_numerical_tests" time="0.189327" status="run">
+		<properties/>
+		<system-out>{"check":"softened_equilateral_convergence","position_errors":[4.33231273435e-05,1.08308947417e-05,2.70773073456e-06],"refinement_ratios":[3.9999583023,3.99998958665],"passed":true}
+{"check":"extreme_configuration_work_bound","steps":128,"truncated_advances":1,"passed":true}
+</system-out>
+	</testcase>
+	<testcase name="threebs_numerical_presets" classname="threebs_numerical_presets" time="0.420597" status="run">
+		<properties/>
+		<system-out>{"check":"softened_equilateral_convergence","position_errors":[4.33231273435e-05,1.08308947417e-05,2.70773073456e-06],"refinement_ratios":[3.9999583023,3.99998958665],"passed":true}
+{"check":"extreme_configuration_work_bound","steps":128,"truncated_advances":1,"passed":true}
+{"preset":"eightfold-dawn","beat_units":60,"sampled_every_beats":0.01,"conservative_energy_excursion":5.47851498528e-06,"half_step_energy_excursion":1.36971083165e-06,"relative_angular_momentum_excursion":1.17273035786e-14,"minimum_sampled_separation":0.583719646719,"repeat_max_state_difference":0,"half_step_final_state_difference":0.00016699172129,"published_policy_respawns":0,"passed":true}
+{"preset":"lagrange-glass","beat_units":60,"sampled_every_beats":0.01,"conservative_energy_excursion":0.000914511833523,"half_step_energy_excursion":0.000228835097674,"relative_angular_momentum_excursion":3.26587100639e-15,"minimum_sampled_separation":0.14766052887,"repeat_max_state_difference":0,"half_step_final_state_difference":0.000441841792451,"...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="threebs_core_realtime_profile" classname="threebs_core_realtime_profile" time="1.06244" status="run">
+		<properties/>
+		<system-out>{"mode":0,"sample_rate":44100,"block_size":64,"transitions":false,"measured_blocks":128,"cold_cpp_allocations":0,"cold_cpp_frees":0,"warm_cpp_allocations":0,"warm_cpp_frees":0,"p50_us":12.625,"p95_us":13.208,"p99_us":26.459,"max_us":40.459,"budget_us":1451.2472,"overruns":0,"passed":true}
+{"mode":0,"sample_rate":44100,"block_size":512,"transitions":false,"measured_blocks":128,"cold_cpp_allocations":0,"cold_cpp_frees":0,"warm_cpp_allocations":0,"warm_cpp_frees":0,"p50_us":100.583,"p95_us":125.333,"p99_us":133.167,"max_us":249.459,"budget_us":11609.977,"overruns":0,"passed":true}
+{"mode":0,"sample_rate":48000,"block_size":64,"transitions":false,"measured_blocks":128,"cold_cpp_allocations":0,"cold_cpp_frees":0,"warm_cpp_allocations":0,"warm_cpp_frees":0,"p50_us":12.875,"p95_us":13.208,"p99_us":24.875,"max_us":60.459,"budget_us":1333.3333,"overruns":0,"passed":true}
+{"mode":0,"sample_rate":48000,"block_size":512,"transitions":false,"measured_blocks":128,"cold_cpp_allocations":0,"cold_cpp_frees":0,"warm_cpp_alloca...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="threebs_input_key_ledger_tests" classname="threebs_input_key_ledger_tests" time="0.273817" status="run">
+		<properties/>
+		<system-out>input ledger random_events=100000 dense_releases=32768 scan_reference_us=24307.8 linked_ledger_us=14.792 (portable diagnostic; not a native callback deadline)
+</system-out>
+	</testcase>
+	<testcase name="threebs_command_mailbox_tests" classname="threebs_command_mailbox_tests" time="0.203397" status="run">
+		<properties/>
+		<system-out>mailbox publications=250000 consumed=58256 final=251024 coherent=1
+</system-out>
+	</testcase>
+	<testcase name="threebs_standalone_tests" classname="threebs_standalone_tests" time="0.21962" status="run">
+		<properties/>
+		<system-out>PASS 30-minute absolute sample timeline has no accumulated wakeup drift
+PASS sample deadline includes fixed look-ahead exactly once
+PASS bounded worker jitter does not fault
+PASS unbounded late wakeup is detected
+PASS late recovery never schedules cancelled history in the past
+PASS destination ledger counts overlapping channel/key identities
+PASS reset/output replacement/quit cleanup targets actually delivered notes
+PASS repeated cleanup is idempotent
+PASS failed output cleanup retains every delivered note and stops at the first rejection
+PASS partial cleanup removes only note-offs accepted by the destination
+PASS partial cleanup retains the original channel/key of each unsent note-off
+PASS repeated output failure cannot forget remaining cleanup obligations
+PASS reconnection retries exactly the outstanding note-offs without resending accepted cleanup
+PASS a fully cleaned destination needs no further send attempt
+PASS saturated mailbox publishes coherent increasing revisions and final edit
+PASS runtime-style s...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="threebs_renderer_data_tests" classname="threebs_renderer_data_tests" time="0.209697" status="run">
+		<properties/>
+		<system-out>Renderer ownership, trails and note timeline tests passed
+</system-out>
+	</testcase>
+	<testcase name="threebs_factory_presets" classname="threebs_factory_presets" time="0.314683" status="run">
+		<properties/>
+		<system-out>-- Validated 24 factory presets (schema v2)
+</system-out>
+	</testcase>
+	<testcase name="threebs_voicing_presets" classname="threebs_voicing_presets" time="0.131824" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="threebs_star_catalog" classname="threebs_star_catalog" time="0.0213411" status="run">
+		<properties/>
+		<system-out>-- Validated 8921 HYG star catalogue rows
+</system-out>
+	</testcase>
+	<testcase name="threebs_ui_smoke" classname="threebs_ui_smoke" time="6.74921" status="run">
+		<properties/>
+		<system-out>2026-12-01 20:04:36.386 3bs UI Acceptance[30600:12619817] Metal API Validation Enabled
+UI acceptance passed: 15 page/size layouts, all voicing modes/units, keyboard focus, presentation, strict numeric parsing, dialog validation and owner-close races
+</system-out>
+	</testcase>
+	<testcase name="threebs_metal_smoke" classname="threebs_metal_smoke" time="1.84333" status="run">
+		<properties/>
+		<system-out>2026-12-01 20:04:43.146 threebs_metal_smoke[30718:12620519] Metal API Validation Enabled
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal resources: Required renderer resource allocation failed
+3bs Metal r...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="threebs_plugin_tests" classname="threebs_plugin_tests" time="2.10943" status="run">
+		<properties/>
+		<system-out>2026-12-01 20:04:45.140 threebs_plugin_tests[30735:12620855] Metal API Validation Enabled
+All plugin reliability regressions passed
+All plugin tests passed
+</system-out>
+	</testcase>
+	<testcase name="threebs_processor_concurrency_tests" classname="threebs_processor_concurrency_tests" time="2.54239" status="run">
+		<properties/>
+		<system-out>processor concurrency publications=384 save_restore_pairs=768 callbacks=39963 notes=3282 snapshots=30194 errors=0 final_ack=1 timed_out=0 deadline_seconds=20
+</system-out>
+	</testcase>
+	<testcase name="threebs_realtime_profile" classname="threebs_realtime_profile" time="2.07853" status="run">
+		<properties/>
+		<system-out>cold-command-consumption blocks=1 frames=512 cpp_allocations=0 c_allocations=0 frees=0 average_us=156.583 maximum_us=156.583
+short-input-and-long-sysex blocks=128 frames=128 cpp_allocations=0 c_allocations=0 frees=0 average_us=34.027 maximum_us=773.625
+dense-input-releases blocks=4 frames=64 cpp_allocations=0 c_allocations=0 frees=0 average_us=289.5 maximum_us=358.834
+steady-state blocks=2048 frames=512 cpp_allocations=0 c_allocations=0 frees=0 average_us=100.187 maximum_us=685.291
+reset-with-input blocks=1 frames=64 cpp_allocations=0 c_allocations=0 frees=0 average_us=23.916 maximum_us=23.916
+state-replacement-large-block blocks=4 frames=16384 cpp_allocations=0 c_allocations=0 frees=0 average_us=3167.26 maximum_us=3455.33
+bypass-cleanup blocks=1 frames=512 cpp_allocations=0 c_allocations=0 frees=0 average_us=1.625 maximum_us=1.625
+panic-cleanup blocks=1 frames=512 cpp_allocations=0 c_allocations=0 frees=0 average_us=97 maximum_us=97
+callbacks=2188 average_us=102.214 maximum_us=3455.33 (mixed sizes; timing di...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="threebs_standalone_runtime_tests" classname="threebs_standalone_runtime_tests" time="3.5088" status="run">
+		<properties/>
+		<system-out>CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+CoreMIDI error, line 1778 - ffffffce
+PASS test runs on the JUCE message thread
+PASS runtime accepts its virtual output route
+PASS worker creates the virtual CoreMIDI output
+PASS loopback connects only to the test-created virtual source
+PASS CoreMIDI loopback receives the three generated voice notes
+PASS MIDI generation continues while the message thread is stalled
+PASS captured note count covers the complete elapsed stall interv...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+</testsuite>

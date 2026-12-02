@@ -1,6 +1,6 @@
 # The Three Body Solution - Project Status
 
-Last updated: 2026-12-01 17-11 GMT-3
+Last updated: 2026-12-01 21-25 GMT-3
 
 ## Project purpose
 
@@ -46,6 +46,10 @@ configuration succeeded but the workspace sandbox blocked the build tool.
 No installed bundle was replaced and no product test ran in that session.
 The [local qualification checkpoint](reliability/2026-12-01/MAC-QUALIFICATION.md)
 retains the evidence and [operator handoff](reliability/2026-12-01/OPERATOR-HANDOFF.md).
+The later [local continuation](reliability/2026-12-01/LOCAL-NATIVE-CONTINUATION.md)
+built all Release formats, passed 18/18 native tests, auval and pluginval, and
+installed the verified candidate after preserving the existing bundles. Actual
+host, physical-device and combined interactive qualification remain open.
 
 ## Architecture overview
 
@@ -143,6 +147,10 @@ repository.
 
 ## Recent changes
 
+- 2026-12-01: installed the verified candidate with original bundle backups;
+  built Release and passed 18/18 local native tests, auval and pluginval.
+  Retained a short interrupted standalone MIDI capture; Ableton candidate
+  loading and the remaining host/device/interactive gates are not established.
 - 2026-12-01: recorded authorised Mac preflight and native metadata execution,
   verified candidate identity and 36 canonical source/build files, and retained
   the installation and workspace-build blockers. Actual host/device/display
@@ -299,6 +307,16 @@ pinned to 8.0.13.
 
 ### Local qualification attempt — 1 December 2026
 
+A later unrestricted local continuation built the Release formats and passed
+18/18 native tests, auval and pluginval. Existing AU/VST3 bundles were
+preserved outside scan directories before installation of the verified
+candidate. A short standalone receiver capture ended with normal app
+termination; it is not the combined 30-minute session. Live launched and
+rescanned but no candidate load was established. Full evidence, exact hashes
+and limitations are in the [continuation record](reliability/2026-12-01/LOCAL-NATIVE-CONTINUATION.md).
+
+The following paragraphs describe the earlier, separate attempt.
+
 The observed environment is an Apple M1 Max running macOS 27.2.1 (26B131), with
 Ableton Live 12 Suite 12.4.16. A bounded Objective-C++ inventory compiled and
 ran successfully in the isolated workspace; its native screen query measured
@@ -363,10 +381,9 @@ Historical native evidence:
 
 ## Next steps
 
-Use the [operator handoff](reliability/2026-12-01/OPERATOR-HANDOFF.md) to install
-the exact candidate while preserving existing bundles and projects, then apply
-the versioned acceptance checklist for the remaining host/device/display
-sessions. Record observed versions, destination, build SHA,
+Use the [continuation record](reliability/2026-12-01/LOCAL-NATIVE-CONTINUATION.md)
+and versioned acceptance checklist to complete the remaining uninterrupted
+host/device/display sessions. Record observed versions, destination, build SHA,
 results and any failure before making a release-readiness claim. Project
 administration is derived from the canonical owner and reconciled in
 `krahd/tom-work-admin`; technical evidence remains here.
@@ -395,5 +412,5 @@ material and may contain placeholders or superseded spelling.
 
 ---
 
-Last updated: 2026-12-01 17-11 GMT-3
+Last updated: 2026-12-01 21-25 GMT-3
 
